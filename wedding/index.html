@@ -17,8 +17,16 @@
       content="Trân trọng kính mời Quý khách đến dự tiệc cưới của Đức Thiện và Ngọc Trâm · 16:00, Chủ Nhật, 27.12.2026 · Nhà Hàng Trúc Chỉ Vàng, Lô CX2, P. Cửu Việt, Gia Lâm, Hà Nội."
     />
     <link rel="icon" href="data:," />
+    <script>
+      // Every load replays the envelope intro (.stage) from the top of the page.
+      history.scrollRestoration = "manual";
+      // Back/forward may restore an already opened card from memory: start over.
+      addEventListener("pageshow", (e) => {
+        if (e.persisted) location.reload();
+      });
+    </script>
     <script defer src="../wedding-invitation/config.js"></script>
-    <script defer src="./cloned2_files/index-BMDK_iQH.js?v=12"></script>
+    <script defer src="./cloned2_files/index-BMDK_iQH.js?v=13"></script>
     <link rel="stylesheet" href="./cloned2_files/card10-cf199f15b628.css" />
     <style>
       .swal2-popup.swal2-toast {
@@ -1199,7 +1207,7 @@
         text-align: center;
       }
     </style>
-    <link rel="stylesheet" href="./stage.css" />
+    <link rel="stylesheet" href="./stage.css?v=2" />
   </head>
   <body
     style=""
@@ -1208,6 +1216,29 @@
     data-gr-aaa-loaded="14.1356.0"
   >
     <div id="root">
+      <!-- Envelope cover, in the HTML so it shows on every load before any script runs
+           (same idea as .cover in wedding-invitation). The bundle replaces it with the
+           live, clickable version: keep both in sync. -->
+      <div class="opening" data-static aria-label="Open the wedding invitation">
+        <div class="opening-ground"></div>
+        <div class="welcome">
+          <div class="stage">
+            <img class="layer back" src="./assets/back.png" alt="" width="1060" height="1484" />
+            <div class="clip">
+              <div class="card">
+                <img src="./assets/card.png" alt="Save the date! Thien &amp; Tram, December 27th, 2026" />
+                <span class="btn" aria-hidden="true"><img src="./assets/button.png" alt="" /></span>
+              </div>
+            </div>
+            <img class="layer front" src="./assets/front.png" alt="" />
+            <img class="layer bow" src="./assets/bow.png" alt="" />
+            <img class="layer fl fl-tl" src="./assets/flower-tl.png" alt="" />
+            <img class="layer fl fl-tr" src="./assets/flower-tr.png" alt="" />
+            <img class="layer fl fl-bl" src="./assets/flower-bl.png" alt="" />
+            <img class="layer fl fl-br" src="./assets/flower-br.png" alt="" />
+          </div>
+        </div>
+      </div>
       <audio
         src="../wedding-invitation/assets/music/background-dreamland.flac"
         preload="none"

@@ -22426,11 +22426,7 @@ function La() {
     [r, i] = (0, l.useState)(
       () => Math.min(document.documentElement.clientWidth, 520) / 440,
     ),
-    [a, o] = (0, l.useState)(() =>
-      matchMedia(`(prefers-reduced-motion:reduce)`).matches
-        ? `done`
-        : `welcome`,
-    ),
+    [a, o] = (0, l.useState)(`welcome`),
     [s, c] = (0, l.useState)(!1),
     [f, p] = (0, l.useState)(!1),
     [m, h] = (0, l.useState)(!1),
@@ -22475,7 +22471,7 @@ function La() {
     (0, l.useEffect)(() => {
       let e = matchMedia(`(prefers-reduced-motion:reduce)`),
         t = () => {
-          e.matches && (y.current?.progress(1), o(`done`));
+          e.matches && y.current && (y.current.progress(1), o(`done`));
         };
       return (
         e.addEventListener(`change`, t),
@@ -22679,7 +22675,14 @@ function La() {
                             "aria-disabled": !t,
                             onClick: (e) => {
                               (e.preventDefault(),
-                                t && o(`opening`));
+                                t &&
+                                  o(
+                                    matchMedia(
+                                      `(prefers-reduced-motion:reduce)`,
+                                    ).matches
+                                      ? `done`
+                                      : `opening`,
+                                  ));
                             },
                             children: (0, W.jsx)(`img`, {
                               src: `./assets/button.png`,

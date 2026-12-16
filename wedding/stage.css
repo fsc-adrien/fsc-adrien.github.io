@@ -159,6 +159,15 @@
   animation-delay: -3.1s;
 }
 
+/* Static copy in index.html: hold still until the bundle mounts the live one,
+   so the intro plays once, from its first frame. */
+.opening[data-static] .card,
+.opening[data-static] .btn,
+.opening[data-static] .bow,
+.opening[data-static] .fl {
+  animation: none;
+}
+
 @keyframes stage-slide-up {
   from {
     transform: translateY(108.374%);
