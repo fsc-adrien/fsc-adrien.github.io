@@ -44,7 +44,7 @@ There are no runtime layers in the traditional sense. The closest analogue to la
 | [docs/](../../docs/) (root, not this profile) | Legacy, session-specific status reports from prior blog-standardization work | Historical; superseded as the source of truth by this `docs/project-profile/` |
 | `wedding.html`, `config.js` (root), wedding-specific parts of `assets/` | Unrelated personal wedding invitation page | Separate project sharing this repo/deployment — see [00-project-overview.md](00-project-overview.md) |
 | [wedding-invitation/](../../wedding-invitation/) | Full, independent source of the wedding invitation project | Has its own README/config/Apps Script backend; out of scope here |
-| [wedding/](../../wedding/) | Illustrated wedding invitation page, served at `/wedding/` | Not standalone: content, photos and music come from `../wedding-invitation/config.js` and `../wedding-invitation/assets/`, not the root `config.js`. Previous page kept as `index-backup.html` |
+| [wedding/](../../wedding/) | Illustrated wedding invitation page, served at `/wedding/` | Standalone: has its own `config.js`, `assets/` (envelope art, photos, music) and `invitation-assets/` (card bundle, CSS, fonts, artwork). Reads nothing from `../wedding-invitation/` or the root `config.js`, so shared content changes (times, venue, RSVP endpoint) must be made in both folders. Previous page kept as `index-backup.html` |
 
 ## Module dependencies
 

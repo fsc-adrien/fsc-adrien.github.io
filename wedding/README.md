@@ -1,7 +1,9 @@
 # Thien & Tram — online wedding invitation
 
-- `index.html` — the live invitation (formerly `cloned2.html`); its files are in `cloned2_files/`, `assets/` and `stage.css`.
-  Content, photos and music come from `../wedding-invitation/config.js` and `../wedding-invitation/assets/`, so keep both folders side by side.
+- `index.html` — the live invitation (formerly `cloned2.html`); its files are in `invitation-assets/`, `assets/` and `stage.css`.
+  Content is edited in `config.js`; photos and music are in `assets/images/` and `assets/music/`.
+  This folder is self-contained: it has its own copies and does not read anything from `../wedding-invitation/`,
+  so a change there (names, times, RSVP endpoint, photos) must be repeated here.
   Note: the `config.js` at the repo root is a different, older config. Do not point this page at it.
 - `index-backup.html` — the previous `index.html`. Everything below describes that older page (`style.css`, `script.js`).
 

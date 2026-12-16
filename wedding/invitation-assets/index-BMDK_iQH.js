@@ -19457,7 +19457,7 @@ var weddingCopy =
   weddingEvent =
     weddingConfig.events.find((e) => e.main) || weddingConfig.events[0];
 if (!weddingEvent) throw new Error(`Wedding config has no events`);
-// Wording for this page only; ../config.js keeps its original text.
+// Wording for this page only; config.js keeps its original text.
 weddingCopy = Object.fromEntries(
   Object.entries(weddingCopy).map(([e, t]) => [
     e,
@@ -19469,7 +19469,7 @@ var weddingPhotos = [
   ...weddingConfig.photos.album.map((e) => e.src),
 ]
   .filter(Boolean)
-  .map((e) => `../wedding-invitation/` + e),
+  .map((e) => `./` + e),
   weddingPhotoByNode = {
     "12:232": weddingPhotos[0],
     "12:233": weddingPhotos[1] || weddingPhotos[0],
@@ -21354,175 +21354,175 @@ declines`,
   },
   pa = [
     {
-      src: `./cloned2_files/opening/wedding-1.webp`,
+      src: `./invitation-assets/opening/wedding-1.webp`,
       original: `GRI00988 ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-2.webp`,
+      src: `./invitation-assets/opening/wedding-2.webp`,
       original: `GRI09905 cong,ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-3.webp`,
+      src: `./invitation-assets/opening/wedding-3.webp`,
       original: `GRI00052.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-4.webp`,
+      src: `./invitation-assets/opening/wedding-4.webp`,
       original: `y&l (8).jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-5.webp`,
+      src: `./invitation-assets/opening/wedding-5.webp`,
       original: `GRI00280.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-6.webp`,
+      src: `./invitation-assets/opening/wedding-6.webp`,
       original: `GRI00297 ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-7.webp`,
+      src: `./invitation-assets/opening/wedding-7.webp`,
       original: `GRI00625 ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-8.webp`,
+      src: `./invitation-assets/opening/wedding-8.webp`,
       original: `GRI00425.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-9.webp`,
+      src: `./invitation-assets/opening/wedding-9.webp`,
       original: `GRI00715 ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-10.webp`,
+      src: `./invitation-assets/opening/wedding-10.webp`,
       original: `y&l (9).jpeg`,
       width: 1120,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-11.webp`,
+      src: `./invitation-assets/opening/wedding-11.webp`,
       original: `GRI00160.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-12.webp`,
+      src: `./invitation-assets/opening/wedding-12.webp`,
       original: `GRI00259 ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-13.webp`,
+      src: `./invitation-assets/opening/wedding-13.webp`,
       original: `GRI00020.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-14.webp`,
+      src: `./invitation-assets/opening/wedding-14.webp`,
       original: `GRI00681.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-15.webp`,
+      src: `./invitation-assets/opening/wedding-15.webp`,
       original: `GRI00677.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-16.webp`,
+      src: `./invitation-assets/opening/wedding-16.webp`,
       original: `GRI00166.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-17.webp`,
+      src: `./invitation-assets/opening/wedding-17.webp`,
       original: `GRI00143.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-18.webp`,
+      src: `./invitation-assets/opening/wedding-18.webp`,
       original: `GRI00627.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-19.webp`,
+      src: `./invitation-assets/opening/wedding-19.webp`,
       original: `GRI00194.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-20.webp`,
+      src: `./invitation-assets/opening/wedding-20.webp`,
       original: `GRI00307.jpeg`,
       width: 1400,
       height: 933,
     },
     {
-      src: `./cloned2_files/opening/wedding-21.webp`,
+      src: `./invitation-assets/opening/wedding-21.webp`,
       original: `GRI00008.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-22.webp`,
+      src: `./invitation-assets/opening/wedding-22.webp`,
       original: `GRI00575.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-23.webp`,
+      src: `./invitation-assets/opening/wedding-23.webp`,
       original: `GRI00336 ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-24.webp`,
+      src: `./invitation-assets/opening/wedding-24.webp`,
       original: `GRI01057 bia,ban.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-25.webp`,
+      src: `./invitation-assets/opening/wedding-25.webp`,
       original: `GRI00189.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-26.webp`,
+      src: `./invitation-assets/opening/wedding-26.webp`,
       original: `y&l (7).jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-27.webp`,
+      src: `./invitation-assets/opening/wedding-27.webp`,
       original: `GRI00467.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-28.webp`,
+      src: `./invitation-assets/opening/wedding-28.webp`,
       original: `GRI00604.jpeg`,
       width: 933,
       height: 1400,
     },
     {
-      src: `./cloned2_files/opening/wedding-29.webp`,
+      src: `./invitation-assets/opening/wedding-29.webp`,
       original: `GRI00402.jpeg`,
       width: 933,
       height: 1400,
@@ -21730,7 +21730,7 @@ for (let weddingText of ua.texts)
 var ya = ra.create(`paper-slow`, `.9,0,.58,1`),
   ba = ra.create(`paper-reveal`, `.46,0,.09,1`),
   xa = ra.create(`paper-move`, `.3,.075,0,1`),
-  Sa = `./cloned2_files/`,
+  Sa = `./invitation-assets/`,
   Ca = ua.images,
   wa = ua.texts,
   Ta = [
@@ -22584,7 +22584,7 @@ function La() {
       children: [
         (0, W.jsx)(`audio`, {
           ref: v,
-          src: `../wedding-invitation/` + weddingConfig.music.src,
+          src: `./` + weddingConfig.music.src,
           preload: `none`,
           loop: !0,
           onError: () => {

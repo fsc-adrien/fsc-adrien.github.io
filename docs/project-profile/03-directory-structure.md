@@ -58,7 +58,7 @@ Paths are relative to the repo root. "Entry point" means a URL a visitor or craw
 ├── wedding.html, config.js (wedding content), assets/ (wedding music/images/js)
 │                                 # Root-level copy of the wedding invitation site (separate project)
 ├── wedding-invitation/           # Full, independent wedding invitation project (own README, own config.js, apps-script/)
-└── wedding/                      # Illustrated invitation page (index.html); loads ../wedding-invitation/config.js and its assets/
+└── wedding/                      # Illustrated invitation page (index.html); standalone, own config.js, assets/ and invitation-assets/
 ```
 
 ## Entry points
