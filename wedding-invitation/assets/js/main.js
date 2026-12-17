@@ -6,6 +6,34 @@
   "use strict";
 
   var C = window.WEDDING;
+
+  /* ---------- Version: ?dd=<key> applies C.variants[key] (e.g. ?dd=nhagai) ---------- */
+  (function () {
+    var key = (location.search.match(/[?&]dd=([\w-]+)/) || [])[1];
+    var v = key && C.variants && C.variants[key];
+    if (!v) return;
+    document.documentElement.classList.add("dd-" + key); // e.g. html.dd-nhagai, for CSS
+    var main =
+      C.events.filter(function (e) {
+        return e.main;
+      })[0] || C.events[C.events.length - 1];
+    Object.assign(main, v.event || {});
+    (v.program || []).forEach(function (p, i) {
+      if (p && C.program[i]) Object.assign(C.program[i], p);
+    });
+    Object.keys(v.text || {}).forEach(function (l) {
+      Object.assign(C.text[l], v.text[l]);
+    });
+    // Static <title> and description carry the main card's date and place.
+    var d = new Date(new Date(main.start).getTime() + 7 * 3600e3);
+    var day =
+      String(d.getUTCDate()).padStart(2, "0") +
+      "." +
+      String(d.getUTCMonth() + 1).padStart(2, "0") +
+      "." +
+      d.getUTCFullYear();
+    document.title = document.title.replace(/\d{2}\.\d{2}\.\d{4}/, day);
+  })();
   var $ = function (s, r) {
     return (r || document).querySelector(s);
   };
@@ -289,7 +317,7 @@
       "/" +
       icsStamp(ev.end || ev.start) +
       "&location=" +
-      encodeURIComponent(ev.venue + ", " + ev.address) +
+      encodeURIComponent([ev.venue, ev.address].filter(Boolean).join(", ")) +
       "&details=" +
       encodeURIComponent(pick(ev.lunar)) +
       "&ctz=Asia/Ho_Chi_Minh"
@@ -364,7 +392,7 @@
             : '<p class="event__addr">') +
           '<svg class="event__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>' +
           "<span>" +
-          esc(ev.address) +
+          esc(ev.address || ev.venue) + // no address (?dd=nhagai): the venue is the address
           "</span>" +
           (ev.mapUrl ? "</a>" : "</p>") +
           "</div>" +

@@ -33,6 +33,20 @@
         "wedding"
       ],
       "port": 8090
+    },
+    {
+      "name": "wedding-invitation-lan",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8091",
+        "--bind",
+        "0.0.0.0",
+        "--directory",
+        "wedding-invitation"
+      ],
+      "port": 8091
     }
   ]
 }

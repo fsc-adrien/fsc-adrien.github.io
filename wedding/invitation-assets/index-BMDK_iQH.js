@@ -20944,7 +20944,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         text: `307\xA0No\xA0Trang\xA0Long\xA0Street,
 Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
         x: 57,
-        y: 2610,
+        y: 2650,
         w: 328,
         h: 40,
         size: 15,

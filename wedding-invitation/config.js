@@ -66,6 +66,35 @@ window.WEDDING = {
     },
   ],
 
+  /* Other versions of the card, opened with ?dd=<key> (e.g. ?dd=nhagai).
+     `event` replaces fields of the main event above, `program` replaces fields
+     of the programme items by position, `text` replaces wording in config.text
+     (one entry per language). Anything not listed stays as on the main card. */
+  variants: {
+    // Bride's side: the "vu quy" ceremony, one day earlier, at her family's home.
+    nhagai: {
+      event: {
+        start: "2026-12-26T16:00:00+07:00",
+        end: "2026-12-26T21:30:00+07:00",
+        lunar: {
+          vi: "Tức ngày 18 tháng 11 năm Bính Ngọ",
+          en: "18th day of the 11th lunar month",
+        },
+        lunarShort: "18.11",
+        venue: "Thôn Hai Bà Trưng, Văn Giang, Hưng Yên",
+        address: "",
+        mapUrl: "https://maps.app.goo.gl/JQpgV9iTpvSZjpFj7",
+      },
+      program: [null, { title: { vi: "Lễ vu quy", en: "The ceremony" } }],
+      text: {
+        vi: {
+          heroKicker: "Lễ vu quy",
+          familyIntro: "Trân trọng báo tin lễ vu quy của con chúng tôi",
+        },
+      },
+    },
+  },
+
   /* The reception programme, shown with hand-drawn sketches.
      sketch: 'lanterns' | 'tea' | 'cake' | 'toast' | 'scooter' | 'envelope' (see assets/js/sketches.js)
      [] hides the section. */

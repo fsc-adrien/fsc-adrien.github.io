@@ -777,3 +777,6 @@ a.event__addr:hover span { text-decoration-color: var(--burgundy); }
 
   .closing__names { font-size: 56px; }
 }
+
+/* Bride's side (?dd=nhagai): the venue sketch's "TRÚC CHỈ VÀNG" sign is the restaurant's name. */
+.dd-nhagai .sketch__ink--sign { display: none; }
