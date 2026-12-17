@@ -274,52 +274,16 @@
       .replace(/[-:]/g, "")
       .replace(/\.\d{3}/, "");
   }
-  function icsEsc(s) {
-    return String(s)
-      .replace(/\\/g, "\\\\")
-      .replace(/([,;])/g, "\\$1")
-      .replace(/\n/g, "\\n");
-  }
-  function eventTitle(ev) {
+  function eventTitle() {
     return (
-      pick(ev.name) +
-      " · " +
-      C.couple.groom.shortName +
-      " & " +
-      C.couple.bride.shortName
+      "Đám cưới " + C.couple.groom.shortName + " & " + C.couple.bride.shortName
     );
-  }
-  function icsHref(ev) {
-    var body = [
-      "BEGIN:VCALENDAR",
-      "VERSION:2.0",
-      "PRODID:-//Wedding Invitation//EN",
-      "CALSCALE:GREGORIAN",
-      "METHOD:PUBLISH",
-      "BEGIN:VEVENT",
-      "UID:" + ev.id + "@wedding-invitation",
-      "DTSTAMP:" + icsStamp(new Date().toISOString()),
-      "DTSTART:" + icsStamp(ev.start),
-      "DTEND:" + icsStamp(ev.end || ev.start),
-      "SUMMARY:" + icsEsc(eventTitle(ev)),
-      "LOCATION:" + icsEsc(ev.venue + ", " + ev.address),
-      "DESCRIPTION:" +
-        icsEsc(pick(ev.lunar) + (ev.mapUrl ? "\n" + ev.mapUrl : "")),
-      "BEGIN:VALARM",
-      "TRIGGER:-P1D",
-      "ACTION:DISPLAY",
-      "DESCRIPTION:" + icsEsc(eventTitle(ev)),
-      "END:VALARM",
-      "END:VEVENT",
-      "END:VCALENDAR",
-    ].join("\r\n");
-    return "data:text/calendar;charset=utf-8," + encodeURIComponent(body);
   }
   function googleHref(ev) {
     return (
       "https://calendar.google.com/calendar/render?action=TEMPLATE" +
       "&text=" +
-      encodeURIComponent(eventTitle(ev)) +
+      encodeURIComponent(eventTitle()) +
       "&dates=" +
       icsStamp(ev.start) +
       "/" +
@@ -415,28 +379,11 @@
               esc(t("directions")) +
               "</a>"
             : "") +
-          '<button class="btn btn--ghost" type="button" data-cal="' +
-          i +
-          '" aria-expanded="false" aria-controls="cal-' +
-          i +
-          '">' +
-          esc(t("addCalendar")) +
-          "</button>" +
-          "</div>" +
-          '<div class="event__cal" id="cal-' +
-          i +
-          '" hidden>' +
-          '<a href="' +
-          icsHref(ev) +
-          '" download="' +
-          esc(ev.id) +
-          '.ics">' +
-          esc(t("calendarIcs")) +
-          "</a>" +
-          '<a href="' +
+          // "Lưu vào lịch" opens Google Calendar directly (no .ics file).
+          '<a class="btn btn--ghost" href="' +
           esc(googleHref(ev)) +
           '" target="_blank" rel="noopener">' +
-          esc(t("calendarGoogle")) +
+          esc(t("addCalendar")) +
           "</a>" +
           "</div></article>"
         );
@@ -444,14 +391,6 @@
       .join("");
     prepSketch($("#events"));
   }
-  $("#events").addEventListener("click", function (e) {
-    var b = e.target.closest("[data-cal]");
-    if (!b) return;
-    var panel = document.getElementById("cal-" + b.getAttribute("data-cal"));
-    var open = panel.hidden;
-    panel.hidden = !open;
-    b.setAttribute("aria-expanded", String(open));
-  });
 
   /* ---------- Date: tear-off calendar ('bloc') or month page ('page') ---------- */
   var calStyle =

@@ -66,18 +66,18 @@ window.WEDDING = {
     },
     {
       // Bride's side version of the card, opened with ?dd=nhagai
-      // (the id below). Same date and time as above; only the place changes.
+      // (the id below). Held on 26.12, one day before the main card; same times.
       id: "nhagai",
       name: { vi: "", en: "" },
       doors: "16:00",
       sketch: "venue",
-      start: "2026-12-27T16:00:00+07:00",
-      end: "2026-12-27T21:30:00+07:00",
+      start: "2026-12-26T16:00:00+07:00",
+      end: "2026-12-26T21:30:00+07:00",
       lunar: {
-        vi: "Tức ngày 19 tháng 11 năm Bính Ngọ",
-        en: "19th day of the 11th lunar month",
+        vi: "Tức ngày 18 tháng 11 năm Bính Ngọ",
+        en: "18th day of the 11th lunar month",
       },
-      lunarShort: "19.11",
+      lunarShort: "18.11",
       lunarYear: { vi: "Năm Bính Ngọ", en: "Year of the Horse" },
       venue: "Thôn Hai Bà Trưng, Văn Giang, Hưng Yên",
       venueSize: 18, // px; the venue line is 28.1px on the main card
