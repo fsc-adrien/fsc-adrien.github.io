@@ -4,14 +4,35 @@
     {
       "name": "static-http",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8000"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8000"
+      ],
       "port": 8000
     },
     {
       "name": "php-server",
       "runtimeExecutable": "php",
-      "runtimeArgs": ["-S", "localhost:8080"],
+      "runtimeArgs": [
+        "-S",
+        "localhost:8080"
+      ],
       "port": 8080
+    },
+    {
+      "name": "wedding-lan",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8090",
+        "--bind",
+        "0.0.0.0",
+        "--directory",
+        "wedding"
+      ],
+      "port": 8090
     }
   ]
 }

@@ -208,6 +208,33 @@
   }
 }
 
+/* Wide screens (desktop, tablet landscape): instead of stretching the art to the
+   full width, keep it in a centred 9:16 column, exactly as on a phone, and
+   continue the green stripes of back.png on both sides.
+   1060x1484 art squeezed into 9:16: scaleX = (9/16) / (1060/1484) = 0.7875. */
+@media (min-aspect-ratio: 9/16) {
+  .opening .welcome {
+    background: linear-gradient(
+      to bottom,
+        #e1e6cf 0.000% 8.962%,
+        #aeb69a 8.962% 20.081%,
+        #e1e6cf 20.081% 32.143%,
+        #aeb69a 32.143% 43.935%,
+        #e1e6cf 43.935% 56.132%,
+        #aeb69a 56.132% 67.183%,
+        #e1e6cf 67.183% 79.717%,
+        #aeb69a 79.717% 90.296%,
+        #e1e6cf 90.296% 100.000%
+    );
+  }
+
+  .opening .stage {
+    left: calc(50vw - 100vh * 9 / 32);
+    left: calc(50vw - 100svh * 9 / 32);
+    transform: scaleX(0.7875);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .opening .card,
   .opening .btn,

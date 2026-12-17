@@ -36,7 +36,13 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="vi_VN" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="./assets/icons/favicon.ico?v=2" sizes="any" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/favicon-16x16.png?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32x32.png?v=2" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/icons/favicon-48x48.png?v=2" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/android-chrome-192x192.png?v=2" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/icons/android-chrome-512x512.png?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png?v=2" />
     <script>
       // Every load replays the envelope intro (.stage) from the top of the page.
       history.scrollRestoration = "manual";
@@ -45,8 +51,8 @@
         if (e.persisted) location.reload();
       });
     </script>
-    <script defer src="./config.js"></script>
-    <script defer src="./invitation-assets/index-BMDK_iQH.js?v=26"></script>
+    <script defer src="./config.js?v=5"></script>
+    <script defer src="./invitation-assets/index-BMDK_iQH.js?v=46"></script>
     <link rel="stylesheet" href="./invitation-assets/card10-cf199f15b628.css?v=4" />
     <style>
       .swal2-popup.swal2-toast {
@@ -1226,8 +1232,63 @@
       [data-node-id="12:273"] {
         text-align: center;
       }
+      /* RSVP name field (12:386 + hint 12:387): light paper field with a
+         hand-drawn outline and a pencil, so it reads as "write here" and not
+         as one of the dark buttons around it. */
+      [data-node-id="12:386"] .art-reveal > div {
+        box-sizing: border-box;
+        border: 2px solid var(--ink);
+        border-radius: 34px 30px 36px 28px / 30px 34px 26px 32px !important;
+        background: #fff !important;
+        transition:
+          border-width 0.15s,
+          box-shadow 0.15s;
+      }
+      .invitation:has(.name-input:focus) [data-node-id="12:386"] .art-reveal > div {
+        border-width: 3px;
+        box-shadow: 3px 4px 0 #39461e2e;
+      }
+      .name-input {
+        padding-left: 46px;
+        color: var(--ink);
+        caret-color: var(--ink);
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2339461e' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1.2-4.6L16.4 4.2a2 2 0 0 1 2.8 0l.6.6a2 2 0 0 1 0 2.8L8.6 18.8z'/%3E%3Cpath d='M14.6 6l3.4 3.4M5.2 15.4l3.4 3.4'/%3E%3C/svg%3E")
+          no-repeat 18px 50% / 22px 22px;
+      }
+      .name-input:focus,
+      .name-input:focus-visible {
+        outline: none;
+      }
+      /* Message field (guest-wish): the same pencil at the start of the first
+         ruled line; the first line starts after it, the others use the full width. */
+      .wish-input {
+        text-indent: 28px;
+        background-image:
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2339461e' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1.2-4.6L16.4 4.2a2 2 0 0 1 2.8 0l.6.6a2 2 0 0 1 0 2.8L8.6 18.8z'/%3E%3Cpath d='M14.6 6l3.4 3.4M5.2 15.4l3.4 3.4'/%3E%3C/svg%3E"),
+          repeating-linear-gradient(
+            to bottom,
+            transparent 0 27px,
+            var(--rule) 27px 28px,
+            transparent 28px 32px
+          );
+        background-repeat: no-repeat, repeat;
+        background-position:
+          4px 5px,
+          0 0;
+        background-size:
+          20px 20px,
+          auto;
+      }
+      p.lettering[data-node-id="12:387"] {
+        translate: 13px 0; /* centre in the space right of the pencil */
+        color: rgb(82 96 53 / 0.7);
+        transition: opacity 0.2s;
+      }
+      .invitation:has(.name-input:focus) p.lettering[data-node-id="12:387"] {
+        opacity: 0;
+      }
     </style>
-    <link rel="stylesheet" href="./stage.css?v=2" />
+    <link rel="stylesheet" href="./stage.css?v=3" />
   </head>
   <body
     style=""
@@ -1260,7 +1321,7 @@
         </div>
       </div>
       <audio
-        src="./assets/music/background-dreamland.flac"
+        src="./assets/music/background-music.mp3"
         preload="none"
         loop=""
       ></audio>

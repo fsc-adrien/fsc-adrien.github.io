@@ -64,6 +64,27 @@ window.WEDDING = {
       mapUrl: "https://maps.app.goo.gl/1QvpbXaMuWbdQdr57",
       dressCode: null, // e.g. { vi: 'Trang phục: ...', en: 'Dress code: ...' }
     },
+    {
+      // Bride's side version of the card, opened with ?dd=nhagai
+      // (the id below). Same date and time as above; only the place changes.
+      id: "nhagai",
+      name: { vi: "", en: "" },
+      doors: "16:00",
+      sketch: "venue",
+      start: "2026-12-27T16:00:00+07:00",
+      end: "2026-12-27T21:30:00+07:00",
+      lunar: {
+        vi: "Tức ngày 19 tháng 11 năm Bính Ngọ",
+        en: "19th day of the 11th lunar month",
+      },
+      lunarShort: "19.11",
+      lunarYear: { vi: "Năm Bính Ngọ", en: "Year of the Horse" },
+      venue: "Thôn Hai Bà Trưng, Văn Giang, Hưng Yên",
+      venueSize: 18, // px; the venue line is 28.1px on the main card
+      address: "", // '' leaves the address line under the venue empty
+      mapUrl: "https://maps.app.goo.gl/JQpgV9iTpvSZjpFj7",
+      dressCode: null,
+    },
   ],
 
   /* The reception programme, shown with hand-drawn sketches.
@@ -147,9 +168,9 @@ window.WEDDING = {
   },
 
   music: {
-    // Beautiful in White (Westlife): mixed down to 45%, the song's 1.6 s of opening silence cut, 1.5 s fade-in.
-    // The loudness is lowered in the file because iPhones ignore `volume` and play at the phone's own level.
-    src: "assets/music/background-dreamland.flac",
+    // MP3, 128 kbps, about 4:17. iPhones ignore `volume` and play at the phone's own level,
+    // so if it sounds too loud there, the file itself must be made quieter.
+    src: "assets/music/background-music.mp3",
     volume: 0.4,
     autoplayOnOpen: true, // starts when the guest taps "Mở thiệp"
   },

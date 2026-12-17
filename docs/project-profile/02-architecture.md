@@ -60,7 +60,7 @@ flowchart LR
     Templates -. "intended, currently broken" .-> BuildScripts["scripts/build.js / build_blogs_final.py"]
 ```
 
-There is no cross-page JS routing, no shared state, and no inter-page data passing beyond plain `<a href>` navigation and URL query strings (e.g. the wedding page's `?lang=en`, unrelated to the main site).
+There is no cross-page JS routing, no shared state, and no inter-page data passing beyond plain `<a href>` navigation and URL query strings (e.g. the wedding page's `?lang=en`, and `/wedding/?dd=<event id>`, which shows the venue of that event in `wedding/config.js` — `?dd=nhagai` is the bride's-side version; unrelated to the main site).
 
 ## Important architectural decisions (Confirmed / Inferred)
 
