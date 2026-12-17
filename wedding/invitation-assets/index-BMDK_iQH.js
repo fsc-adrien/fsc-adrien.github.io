@@ -19531,7 +19531,7 @@ var ua = {
         h: 29,
         m: [
           [1, 0, 340.5],
-          [0, 1, 588.5],
+          [0, 1, 628.5],
         ],
         src: `imgVector1.svg`,
         order: 0,
@@ -19589,7 +19589,7 @@ var ua = {
         h: 251,
         m: [
           [1, 0, 25],
-          [0, 1, 425],
+          [0, 1, 465],
         ],
         src: `piece-7-98.webp`,
         order: 9,
@@ -19600,7 +19600,7 @@ var ua = {
         h: 36,
         m: [
           [1, 0, 128],
-          [0, 1, 425],
+          [0, 1, 465],
         ],
         color: `#39461e`,
         radius: 100,
@@ -19624,7 +19624,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 319.2640686035156],
-          [0.47948530316352844, 0.8775498867034912, 753],
+          [0.47948530316352844, 0.8775498867034912, 793],
         ],
         src: `piece-7-217.webp`,
         motion: `star`,
@@ -19636,7 +19636,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 25.264062881469727],
-          [0.47948530316352844, 0.8775498867034912, 821],
+          [0.47948530316352844, 0.8775498867034912, 861],
         ],
         src: `piece-7-218.webp`,
         motion: `star`,
@@ -19683,9 +19683,9 @@ var ua = {
         w: 31,
         h: 44,
         m: [
-          // Moved beside "Lễ thành hôn" in 12:274 (was 407.91, 357.43).
-          [-0.9526334404945374, -0.30412083864212036, 322.9129638671875],
-          [-0.30412083864212036, 0.9526334404945374, 348.928],
+          // Beside "Lễ thành hôn" in 12:274, now its third line (was 407.91, 357.43).
+          [-0.9526334404945374, -0.30412083864212036, 350],
+          [-0.30412083864212036, 0.9526334404945374, 382.928],
         ],
         src: `piece-7-144.webp`,
         motion: `sprig`,
@@ -19697,7 +19697,7 @@ var ua = {
         h: 44,
         m: [
           [-0.9526334404945374, -0.30412083864212036, 355.9129638671875],
-          [-0.30412083864212036, 0.9526334404945374, 827.428],
+          [-0.30412083864212036, 0.9526334404945374, 867.428],
         ],
         src: `piece-7-216.webp`,
         motion: `sprig`,
@@ -19709,7 +19709,7 @@ var ua = {
         h: 34.81864547729492,
         m: [
           [0.9526334404945374, 0.30412083864212036, 61.954524993896484],
-          [-0.30412083864212036, 0.9526334404945374, 504.207],
+          [-0.30412083864212036, 0.9526334404945374, 544.207],
         ],
         src: `piece-7-145.webp`,
         motion: `sprig`,
@@ -19721,7 +19721,7 @@ var ua = {
         h: 43.81631088256836,
         m: [
           [-0.9855343699455261, -0.1694755256175995, 296.3692321777344],
-          [-0.1694755256175995, 0.9855343699455261, 639.525],
+          [-0.1694755256175995, 0.9855343699455261, 679.525],
         ],
         src: `piece-7-147.webp`,
         motion: `heart`,
@@ -19733,7 +19733,7 @@ var ua = {
         h: 34.26186752319336,
         m: [
           [-0.9796433448791504, 0.20074589550495148, 329.49224853515625],
-          [0.20074589550495148, 0.9796433448791504, 640],
+          [0.20074589550495148, 0.9796433448791504, 680],
         ],
         src: `piece-7-148.webp`,
         motion: `heart`,
@@ -19745,7 +19745,7 @@ var ua = {
         h: 324,
         m: [
           [1, 0, 0],
-          [0, 1, 724],
+          [0, 1, 764],
         ],
         src: `piece-7-168.webp`,
         order: 55,
@@ -19756,7 +19756,7 @@ var ua = {
         h: 40.34779357910156,
         m: [
           [0.9328790903091431, 0.36018964648246765, 54.9119987487793],
-          [-0.36018964648246765, 0.9328790903091431, 886.521],
+          [-0.36018964648246765, 0.9328790903091431, 926.521],
         ],
         src: `piece-7-214.webp`,
         motion: `heart`,
@@ -19768,7 +19768,7 @@ var ua = {
         h: 25.791061401367188,
         m: [
           [0.9477839469909668, -0.31891295313835144, 369.4580078125],
-          [0.31891295313835144, 0.9477839469909668, 847.046],
+          [0.31891295313835144, 0.9477839469909668, 887.046],
         ],
         src: `piece-7-219.webp`,
         motion: `heart`,
@@ -19780,7 +19780,7 @@ var ua = {
         h: 40.34779357910156,
         m: [
           [0.9328790903091431, 0.36018964648246765, 23],
-          [-0.36018964648246765, 0.9328790903091431, 3095.02],
+          [-0.36018964648246765, 0.9328790903091431, 3055.02],
         ],
         src: `piece-12-404.webp`,
         motion: `heart`,
@@ -19792,7 +19792,7 @@ var ua = {
         h: 40.34779357910156,
         m: [
           [-0.9328790903091431, -0.36018964648246765, 387.373],
-          [-0.36018964648246765, 0.9328790903091431, 1919.52],
+          [-0.36018964648246765, 0.9328790903091431, 1959.52],
         ],
         src: `piece-12-360.webp`,
         motion: `heart`,
@@ -19804,7 +19804,7 @@ var ua = {
         h: 40.34779357910156,
         m: [
           [0.9589108824729919, -0.28370732069015503, 376.574],
-          [0.28370732069015503, 0.9589108824729919, 2982.7],
+          [0.28370732069015503, 0.9589108824729919, 2942.7],
         ],
         src: `piece-12-361.webp`,
         motion: `heart`,
@@ -19816,7 +19816,7 @@ var ua = {
         h: 40.34779357910156,
         m: [
           [0.9589108824729919, -0.28370732069015503, 30.447],
-          [0.28370732069015503, 0.9589108824729919, 3512.5],
+          [0.28370732069015503, 0.9589108824729919, 3472.5],
         ],
         src: `piece-12-406.webp`,
         motion: `heart`,
@@ -19828,7 +19828,7 @@ var ua = {
         h: 22.345556259155273,
         m: [
           [-0.9328790903091431, -0.36018964648246765, 102.575],
-          [-0.36018964648246765, 0.9328790903091431, 1697.38],
+          [-0.36018964648246765, 0.9328790903091431, 1737.38],
         ],
         src: `piece-12-301.webp`,
         motion: `heart`,
@@ -19840,7 +19840,7 @@ var ua = {
         h: 44,
         m: [
           [-0.9526334404945374, -0.30412083864212036, 150],
-          [-0.30412083864212036, 0.9526334404945374, 4426.5],
+          [-0.30412083864212036, 0.9526334404945374, 4386.5],
         ],
         src: `piece-12-285.webp`,
         motion: `sprig`,
@@ -19852,7 +19852,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 338],
-          [0.47948530316352844, 0.8775498867034912, 4421.5],
+          [0.47948530316352844, 0.8775498867034912, 4381.5],
         ],
         src: `piece-12-286.webp`,
         motion: `star`,
@@ -19864,7 +19864,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 358.264],
-          [0.47948530316352844, 0.8775498867034912, 3060.5],
+          [0.47948530316352844, 0.8775498867034912, 3020.5],
         ],
         src: `piece-12-403.webp`,
         motion: `star`,
@@ -19876,7 +19876,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 56.264],
-          [0.47948530316352844, 0.8775498867034912, 1900],
+          [0.47948530316352844, 0.8775498867034912, 1940],
         ],
         src: `piece-12-402.webp`,
         motion: `star`,
@@ -19888,7 +19888,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 43.264],
-          [0.47948530316352844, 0.8775498867034912, 2797],
+          [0.47948530316352844, 0.8775498867034912, 2757],
         ],
         src: `piece-12-359.webp`,
         motion: `star`,
@@ -19900,7 +19900,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 351.264],
-          [0.47948530316352844, 0.8775498867034912, 1626],
+          [0.47948530316352844, 0.8775498867034912, 1666],
         ],
         src: `piece-12-350.webp`,
         motion: `star`,
@@ -19912,7 +19912,7 @@ var ua = {
         h: 306,
         m: [
           [1, 0, 88],
-          [0, 1, 1595],
+          [0, 1, 1635],
         ],
         src: `piece-12-296.webp`,
         motion: `dance`,
@@ -19924,7 +19924,7 @@ var ua = {
         h: 486.5,
         m: [
           [1, 0, 70],
-          [0, 1, 1945],
+          [0, 1, 1985],
         ],
         src: `timeline.webp`,
         alt: `16:00 Đón khách, 16:30 Lễ thành hôn, 16:45 Nâng ly chúc mừng, 17:00 Khai tiệc`,
@@ -19936,7 +19936,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 26.264],
-          [0.47948530316352844, 0.8775498867034912, 4719.5],
+          [0.47948530316352844, 0.8775498867034912, 4679.5],
         ],
         src: `piece-12-281.webp`,
         motion: `star`,
@@ -19948,7 +19948,7 @@ var ua = {
         h: 44,
         m: [
           [0.9367359280586243, -0.35003677010536194, 364.638],
-          [0.35003677010536194, 0.9367359280586243, 1562.64],
+          [0.35003677010536194, 0.9367359280586243, 1602.64],
         ],
         src: `piece-12-279.webp`,
         motion: `sprig`,
@@ -19960,24 +19960,11 @@ var ua = {
         h: 44,
         m: [
           [0.9367359280586243, -0.35003677010536194, 405.402],
-          [0.35003677010536194, 0.9367359280586243, 2621],
+          [0.35003677010536194, 0.9367359280586243, 2661],
         ],
         src: `piece-12-358.webp`,
         motion: `sprig`,
         order: 79,
-      },
-      {
-        // Added: ring box at the top of the card, centred above 12:273
-        // ("Save our date"), in the middle of the gap above it (0-89).
-        id: `ring-box-icon`,
-        w: 58,
-        h: 64,
-        m: [
-          [1, 0, 191],
-          [0, 1, 12.5],
-        ],
-        src: `ring-box-icon.png`,
-        order: 1,
       },
       {
         // Added: hand-drawn calendar, on the left, level with sprig 12:358 (right).
@@ -19992,25 +19979,12 @@ var ua = {
         order: 79.5,
       },
       {
-        // Added: bow tie + veil, centred between calendar-icon and sprig 12:358,
-        // 20px higher than calendar-icon; drawn over the address line 12:327.
-        id: `bow-veil-icon`,
-        w: 97,
-        h: 60,
-        m: [
-          [1, 0, 173],
-          [0, 1, 2580],
-        ],
-        src: `bow-veil-icon.png`,
-        order: 89.5,
-      },
-      {
         id: `12:405`,
         w: 31,
         h: 44,
         m: [
           [0.9367359280586243, -0.35003677010536194, 388.401611328125],
-          [0.35003677010536194, 0.9367359280586243, 3314.5],
+          [0.35003677010536194, 0.9367359280586243, 3274.5],
         ],
         src: `piece-12-405.webp`,
         motion: `sprig`,
@@ -20022,7 +19996,7 @@ var ua = {
         h: 44,
         m: [
           [-0.9367359280586243, 0.35003677010536194, 57.039],
-          [0.35003677010536194, 0.9367359280586243, 3724.5],
+          [0.35003677010536194, 0.9367359280586243, 3684.5],
         ],
         src: `piece-12-408.webp`,
         motion: `sprig`,
@@ -20034,7 +20008,7 @@ var ua = {
         h: 44,
         m: [
           [-0.9367359280586243, 0.35003677010536194, 73.039],
-          [0.35003677010536194, 0.9367359280586243, 2973],
+          [0.35003677010536194, 0.9367359280586243, 2933],
         ],
         src: `piece-12-362.webp`,
         motion: `sprig`,
@@ -20046,7 +20020,7 @@ var ua = {
         h: 44,
         m: [
           [0.9367359280586243, -0.35003677010536194, 385.402],
-          [0.35003677010536194, 0.9367359280586243, 4060.5],
+          [0.35003677010536194, 0.9367359280586243, 4020.5],
         ],
         src: `piece-12-409.webp`,
         motion: `sprig`,
@@ -20058,7 +20032,7 @@ var ua = {
         h: 44,
         m: [
           [0.9367359280586243, -0.35003677010536194, 81.402],
-          [0.35003677010536194, 0.9367359280586243, 1608],
+          [0.35003677010536194, 0.9367359280586243, 1648],
         ],
         src: `piece-12-351.webp`,
         motion: `sprig`,
@@ -20070,7 +20044,7 @@ var ua = {
         h: 37,
         m: [
           [1, 0, 208],
-          [0, 1, 2461],
+          [0, 1, 2501],
         ],
         src: `piece-12-291.webp`,
         order: 90,
@@ -20081,7 +20055,7 @@ var ua = {
         h: 43,
         m: [
           [1, 0, 226],
-          [0, 1, 2694],
+          [0, 1, 2654],
         ],
         color: `#39461e`,
         radius: 100,
@@ -20093,7 +20067,7 @@ var ua = {
         h: 43,
         m: [
           [1, 0, 52],
-          [0, 1, 2694],
+          [0, 1, 2654],
         ],
         color: `#39461e`,
         radius: 100,
@@ -20105,7 +20079,7 @@ var ua = {
         h: 236,
         m: [
           [1, 0, 76],
-          [0, 1, 2752],
+          [0, 1, 2712],
         ],
         src: `piece-12-356.webp?v=2`,
         order: 93,
@@ -20116,7 +20090,7 @@ var ua = {
         h: 346.2681884765625,
         m: [
           [1, 0, 19],
-          [0, 1, 3750.5],
+          [0, 1, 3710.5],
         ],
         src: `piece-12-395.webp`,
         order: 94,
@@ -20127,7 +20101,7 @@ var ua = {
         h: 56,
         m: [
           [1, 0, 49],
-          [0, 1, 3420.5],
+          [0, 1, 3380.5],
         ],
         color: `#39461e`,
         radius: 100,
@@ -20139,7 +20113,7 @@ var ua = {
         h: 46,
         m: [
           [1, 0, 110],
-          [0, 1, 3750.5],
+          [0, 1, 3710.5],
         ],
         color: `#39461e`,
         radius: 100,
@@ -20151,7 +20125,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 382.264],
-          [0.47948530316352844, 0.8775498867034912, 3704.5],
+          [0.47948530316352844, 0.8775498867034912, 3664.5],
         ],
         src: `piece-12-407.webp`,
         motion: `star`,
@@ -20163,7 +20137,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 393],
-          [0.47948530316352844, 0.8775498867034912, 4731.5],
+          [0.47948530316352844, 0.8775498867034912, 4691.5],
         ],
         src: `piece-12-415.webp`,
         motion: `star`,
@@ -20175,7 +20149,7 @@ var ua = {
         h: 159,
         m: [
           [1, 0, 23],
-          [0, 1, 4164.5],
+          [0, 1, 4124.5],
         ],
         src: `piece-12-345.webp`,
         order: 101,
@@ -20186,7 +20160,7 @@ var ua = {
         h: 36,
         m: [
           [1, 0, 127],
-          [0, 1, 4126.5],
+          [0, 1, 4086.5],
         ],
         color: `#39461e`,
         radius: 100,
@@ -20198,7 +20172,7 @@ var ua = {
         h: 438,
         m: [
           [1, 0, 45],
-          [0, 1, 1078],
+          [0, 1, 1118],
         ],
         src: `kids-getting-married.webp`,
         alt: `Thiện và Trâm hồi nhỏ ngồi trên xe máy đồ chơi. These kids are getting married!! 27.12.2026`,
@@ -20210,7 +20184,7 @@ var ua = {
         h: 118,
         m: [
           [1, 0, 38],
-          [0, 1, 3204.5],
+          [0, 1, 3164.5],
         ],
         src: `imgGroup50.svg`,
         blob: 0,
@@ -20222,7 +20196,7 @@ var ua = {
         h: 118,
         m: [
           [1, 0, 230],
-          [0, 1, 3204.5],
+          [0, 1, 3164.5],
         ],
         src: `imgGroup50.svg`,
         blob: 192,
@@ -20234,7 +20208,7 @@ var ua = {
         h: 118,
         m: [
           [1, 0, 38],
-          [0, 1, 3574.5],
+          [0, 1, 3534.5],
         ],
         src: `imgGroup50.svg`,
         blob: 0,
@@ -20246,7 +20220,7 @@ var ua = {
         h: 118,
         m: [
           [1, 0, 230],
-          [0, 1, 3574.5],
+          [0, 1, 3534.5],
         ],
         src: `imgGroup50.svg`,
         blob: 192,
@@ -20258,7 +20232,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 407],
-          [0.47948530316352844, 0.8775498867034912, 1198],
+          [0.47948530316352844, 0.8775498867034912, 1238],
         ],
         src: `piece-12-242.webp`,
         motion: `star`,
@@ -20270,7 +20244,7 @@ var ua = {
         h: 33.91983413696289,
         m: [
           [0.8775498867034912, -0.47948530316352844, 15],
-          [0.47948530316352844, 0.8775498867034912, 1395],
+          [0.47948530316352844, 0.8775498867034912, 1435],
         ],
         src: `piece-12-243.webp`,
         motion: `star`,
@@ -20282,7 +20256,7 @@ var ua = {
         h: 44,
         m: [
           [-0.9526334404945374, -0.30412083864212036, 424],
-          [-0.30412083864212036, 0.9526334404945374, 4631.5],
+          [-0.30412083864212036, 0.9526334404945374, 4591.5],
         ],
         src: `piece-12-254.webp`,
         motion: `sprig`,
@@ -20294,7 +20268,7 @@ var ua = {
         h: 44,
         m: [
           [0.9526334404945374, 0.30412083864212036, 2],
-          [-0.30412083864212036, 0.9526334404945374, 1138],
+          [-0.30412083864212036, 0.9526334404945374, 1178],
         ],
         src: `piece-12-258.webp`,
         motion: `sprig`,
@@ -20306,7 +20280,7 @@ var ua = {
         h: 34.26186752319336,
         m: [
           [-0.9787945747375488, -0.2048444002866745, 391],
-          [-0.2048444002866745, 0.9787945747375488, 4801.5],
+          [-0.2048444002866745, 0.9787945747375488, 4761.5],
         ],
         src: `piece-12-240.webp`,
         motion: `heart`,
@@ -20318,7 +20292,7 @@ var ua = {
         h: 31.480138778686523,
         m: [
           [-0.9787945747375488, -0.2048444002866745, 433.093],
-          [-0.2048444002866745, 0.9787945747375488, 1438],
+          [-0.2048444002866745, 0.9787945747375488, 1478],
         ],
         src: `piece-12-257.webp`,
         motion: `heart`,
@@ -20330,7 +20304,7 @@ var ua = {
         h: 40.34779357910156,
         m: [
           [0.9328790903091431, 0.36018964648246765, 42],
-          [-0.36018964648246765, 0.9328790903091431, 4796.5],
+          [-0.36018964648246765, 0.9328790903091431, 4756.5],
         ],
         src: `piece-12-241.webp`,
         motion: `heart`,
@@ -20342,7 +20316,7 @@ var ua = {
         h: 433.4,
         m: [
           [1, 0, 0],
-          [0, 1, 4401.5],
+          [0, 1, 4361.5],
         ],
         src: `holding-hands.webp`,
         order: 112,
@@ -20382,8 +20356,8 @@ var ua = {
         x: 20,
         y: 314,
         w: 400,
-        h: 102,
-        size: 15,
+        h: 142,
+        size: 19,
         align: `CENTER`,
         font: { family: `DFVN Excalifont`, style: `Regular` },
         src: `text-12-274.svg`,
@@ -20419,7 +20393,7 @@ var ua = {
         id: `7:101`,
         text: `december`,
         x: 134.5,
-        y: 429.25,
+        y: 469.25,
         w: 180,
         h: 27.5,
         size: 22,
@@ -20433,7 +20407,7 @@ var ua = {
         id: `7:102`,
         text: `T2    T3    T4    T5    T6    T7    CN`,
         x: 73,
-        y: 472,
+        y: 512,
         w: 294,
         h: 29,
         size: 22.87863540649414,
@@ -20446,7 +20420,7 @@ var ua = {
         id: `7:108`,
         text: `01`,
         x: 123,
-        y: 501,
+        y: 541,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20459,7 +20433,7 @@ var ua = {
         id: `7:114`,
         text: `08`,
         x: 123,
-        y: 530,
+        y: 570,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20472,7 +20446,7 @@ var ua = {
         id: `7:132`,
         text: `07`,
         x: 79,
-        y: 530,
+        y: 570,
         w: 20,
         h: 29,
         size: 22.87863540649414,
@@ -20485,7 +20459,7 @@ var ua = {
         id: `7:120`,
         text: `15`,
         x: 123,
-        y: 559,
+        y: 599,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20498,7 +20472,7 @@ var ua = {
         id: `7:133`,
         text: `14`,
         x: 79,
-        y: 559,
+        y: 599,
         w: 17,
         h: 29,
         size: 22.87863540649414,
@@ -20511,7 +20485,7 @@ var ua = {
         id: `7:126`,
         text: `22`,
         x: 123,
-        y: 588,
+        y: 628,
         w: 22,
         h: 29,
         size: 22.87863540649414,
@@ -20524,7 +20498,7 @@ var ua = {
         id: `7:135`,
         text: `29`,
         x: 123,
-        y: 617,
+        y: 657,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20537,7 +20511,7 @@ var ua = {
         id: `7:134`,
         text: `21`,
         x: 79,
-        y: 588,
+        y: 628,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20550,7 +20524,7 @@ var ua = {
         id: `7:136`,
         text: `28`,
         x: 79,
-        y: 617,
+        y: 657,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20563,7 +20537,7 @@ var ua = {
         id: `7:109`,
         text: `02`,
         x: 167,
-        y: 501,
+        y: 541,
         w: 22,
         h: 29,
         size: 22.87863540649414,
@@ -20576,7 +20550,7 @@ var ua = {
         id: `7:115`,
         text: `09`,
         x: 167,
-        y: 530,
+        y: 570,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20589,7 +20563,7 @@ var ua = {
         id: `7:121`,
         text: `16`,
         x: 167,
-        y: 559,
+        y: 599,
         w: 15,
         h: 29,
         size: 22.87863540649414,
@@ -20602,7 +20576,7 @@ var ua = {
         id: `7:127`,
         text: `23`,
         x: 167,
-        y: 588,
+        y: 628,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20615,7 +20589,7 @@ var ua = {
         id: `7:137`,
         text: `30`,
         x: 167,
-        y: 617,
+        y: 657,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20628,7 +20602,7 @@ var ua = {
         id: `7:110`,
         text: `03`,
         x: 212,
-        y: 501,
+        y: 541,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20641,7 +20615,7 @@ var ua = {
         id: `7:116`,
         text: `10`,
         x: 212,
-        y: 530,
+        y: 570,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20654,7 +20628,7 @@ var ua = {
         id: `7:122`,
         text: `17`,
         x: 212,
-        y: 559,
+        y: 599,
         w: 15,
         h: 29,
         size: 22.87863540649414,
@@ -20667,7 +20641,7 @@ var ua = {
         id: `7:128`,
         text: `24`,
         x: 212,
-        y: 588,
+        y: 628,
         w: 23,
         h: 29,
         size: 22.87863540649414,
@@ -20680,7 +20654,7 @@ var ua = {
         id: `7:138`,
         text: `31`,
         x: 212,
-        y: 617,
+        y: 657,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20693,7 +20667,7 @@ var ua = {
         id: `7:111`,
         text: `04`,
         x: 257,
-        y: 501,
+        y: 541,
         w: 23,
         h: 29,
         size: 22.87863540649414,
@@ -20706,7 +20680,7 @@ var ua = {
         id: `7:117`,
         text: `11`,
         x: 257,
-        y: 530,
+        y: 570,
         w: 11,
         h: 29,
         size: 22.87863540649414,
@@ -20719,7 +20693,7 @@ var ua = {
         id: `7:123`,
         text: `18`,
         x: 257,
-        y: 559,
+        y: 599,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20732,7 +20706,7 @@ var ua = {
         id: `7:129`,
         text: `25`,
         x: 257,
-        y: 588,
+        y: 628,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20745,7 +20719,7 @@ var ua = {
         id: `7:112`,
         text: `05`,
         x: 302,
-        y: 501,
+        y: 541,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20758,7 +20732,7 @@ var ua = {
         id: `7:118`,
         text: `12`,
         x: 302,
-        y: 530,
+        y: 570,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20771,7 +20745,7 @@ var ua = {
         id: `7:124`,
         text: `19`,
         x: 302,
-        y: 559,
+        y: 599,
         w: 15,
         h: 29,
         size: 22.87863540649414,
@@ -20784,7 +20758,7 @@ var ua = {
         id: `7:130`,
         text: `26`,
         x: 302,
-        y: 588,
+        y: 628,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20797,7 +20771,7 @@ var ua = {
         id: `7:113`,
         text: `06`,
         x: 348,
-        y: 501,
+        y: 541,
         w: 21,
         h: 29,
         size: 22.87863540649414,
@@ -20810,7 +20784,7 @@ var ua = {
         id: `7:119`,
         text: `13`,
         x: 348,
-        y: 530,
+        y: 570,
         w: 16,
         h: 29,
         size: 22.87863540649414,
@@ -20823,7 +20797,7 @@ var ua = {
         id: `7:125`,
         text: `20`,
         x: 348,
-        y: 559,
+        y: 599,
         w: 22,
         h: 29,
         size: 22.87863540649414,
@@ -20836,7 +20810,7 @@ var ua = {
         id: `7:131`,
         text: `27`,
         x: 348,
-        y: 588,
+        y: 628,
         w: 20,
         h: 29,
         size: 22.87863540649414,
@@ -20851,7 +20825,7 @@ var ua = {
 story\xA0begins,\xA0and\xA0love\xA0is
 \xA0where\xA0it\xA0grows”`,
         x: 20,
-        y: 698,
+        y: 738,
         w: 400,
         h: 20,
         size: 13,
@@ -20864,7 +20838,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         id: `12:289`,
         text: `SUNDAY - 20.12.2026`,
         x: 81,
-        y: 4896.5,
+        y: 4856.5,
         w: 267,
         h: 36,
         size: 20.9,
@@ -20877,7 +20851,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         id: `12:324`,
         text: `Let’s celebrate!!!`,
         x: 121,
-        y: 1552,
+        y: 1592,
         w: 220,
         h: 31,
         size: 22,
@@ -20892,7 +20866,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         id: `lich-trinh`,
         text: `Lịch trình`,
         x: 90,
-        y: 1910,
+        y: 1940,
         w: 250,
         h: 34,
         size: 26.4,
@@ -20904,7 +20878,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         id: `12:288`,
         text: `Aqua Jardin`,
         x: 48,
-        y: 2522,
+        y: 2562,
         w: 346,
         h: 78.68895721435547,
         size: 28.1,
@@ -20917,7 +20891,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         id: `12:287`,
         text: `Location`,
         x: 191,
-        y: 2502,
+        y: 2542,
         w: 60,
         h: 19,
         size: 14.800000190734863,
@@ -20930,7 +20904,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         id: `12:326`,
         text: `Aoraki - Floor 1`,
         x: 170,
-        y: 2597,
+        y: 2637,
         w: 104,
         h: 26,
         size: 19.5,
@@ -20944,7 +20918,7 @@ story\xA0begins,\xA0and\xA0love\xA0is
         text: `307\xA0No\xA0Trang\xA0Long\xA0Street,
 Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
         x: 57,
-        y: 2650,
+        y: 2610,
         w: 328,
         h: 40,
         size: 15,
@@ -20957,7 +20931,7 @@ Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
         id: `12:337`,
         text: `Get direction`,
         x: 233.0,
-        y: 2704.88,
+        y: 2664.88,
         w: 150,
         h: 21.25,
         size: 17,
@@ -20970,7 +20944,7 @@ Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
         id: `12:347`,
         text: `ADD TO CALENDAR`,
         x: 59,
-        y: 2704.88,
+        y: 2664.88,
         w: 150,
         h: 21.25,
         size: 17,
@@ -20983,7 +20957,7 @@ Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
         id: `12:387`,
         text: `Fill your name in`,
         x: 115.5,
-        y: 3437.88,
+        y: 3397.88,
         w: 220,
         h: 21.25,
         size: 17,
@@ -20996,7 +20970,7 @@ Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
         id: `12:401`,
         text: `Leave a wish`,
         x: 115.0,
-        y: 3764.12,
+        y: 3724.12,
         w: 210,
         h: 18.75,
         size: 15,
@@ -21009,7 +20983,7 @@ Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
         id: `12:343`,
         text: `COUNTDOWN`,
         x: 133.5,
-        y: 4132,
+        y: 4092,
         w: 180,
         h: 25.0,
         size: 20,
@@ -21024,7 +20998,7 @@ Binh\xA0Loi\xA0Trung\xA0Ward,\xA0Ho\xA0Chi\xA0Minh\xA0City,\xA0Vietnam.`,
 our special day by\xA0December 01, 2026.
 We can't wait to celebrate with you!`,
         x: 20,
-        y: 3128.5,
+        y: 3088.5,
         w: 400,
         h: 20,
         size: 11.5,
@@ -21037,7 +21011,7 @@ We can't wait to celebrate with you!`,
         id: `12:370`,
         text: `KINDLY RSVP`,
         x: 100,
-        y: 3090.5,
+        y: 3050.5,
         w: 240,
         h: 28,
         size: 22,
@@ -21050,7 +21024,7 @@ We can't wait to celebrate with you!`,
         text: `Joyfully
 accepts`,
         x: 42.0,
-        y: 3253.5,
+        y: 3213.5,
         w: 164,
         h: 20,
         size: 12,
@@ -21062,7 +21036,7 @@ accepts`,
         id: `12:393`,
         text: `Đức Thiện`,
         x: 49.0,
-        y: 3621.62,
+        y: 3581.62,
         w: 150,
         h: 23.75,
         size: 19,
@@ -21075,7 +21049,7 @@ accepts`,
         text: `Regretfully
 declines`,
         x: 234.0,
-        y: 3253.5,
+        y: 3213.5,
         w: 164,
         h: 20,
         size: 12,
@@ -21087,7 +21061,7 @@ declines`,
         id: `12:394`,
         text: `Ngọc Trâm`,
         x: 241.0,
-        y: 3621.62,
+        y: 3581.62,
         w: 150,
         h: 23.75,
         size: 19,
@@ -21099,7 +21073,7 @@ declines`,
         id: `12:374`,
         text: `WHAT’S YOUR NAME?`,
         x: 40,
-        y: 3377.5,
+        y: 3337.5,
         w: 360,
         h: 28,
         size: 21,
@@ -21111,7 +21085,7 @@ declines`,
         id: `12:389`,
         text: `YOU’RE GUEST OF`,
         x: 40,
-        y: 3523.5,
+        y: 3483.5,
         w: 360,
         h: 28,
         size: 21,
@@ -21123,7 +21097,7 @@ declines`,
         id: `12:410`,
         text: `We can’t wait to see you!`,
         x: 20,
-        y: 4347.5,
+        y: 4307.5,
         w: 400,
         h: 20,
         size: 11.5,
@@ -21409,6 +21383,16 @@ function _a(e, t) {
                           ease: `power4.out`,
                           overwrite: !0,
                         })
+                      : i === `fade`
+                        ? // Top content: a slower fade, one item after another.
+                          Ai.to(n, {
+                            opacity: 1,
+                            y: 0,
+                            duration: 0.9,
+                            delay: 0.15 + Math.min(t, 12) * 0.09,
+                            ease: `power2.out`,
+                            overwrite: !0,
+                          })
                       : i === `ornament`
                         ? Ai.to(n, {
                             opacity: 1,
@@ -21491,10 +21475,10 @@ Ai.registerPlugin(la, ra);
 var weddingTextOverrides = {
   "7:97": weddingCopy.whenTitle,
   "12:273": weddingCopy.whenTitle,
-  // The bride's side (?dd=nhagai) holds the "vu quy" ceremony.
+  // The bride's side (?dd=nhagai) holds a family dinner.
   "12:274":
-    `Trân trọng mời mọi người tới chung vui cùng chúng mình!\nLễ ` +
-    (weddingEvent.id === `nhagai` ? `vu quy` : `thành hôn`) +
+    `Trân trọng kính mời quý khách\ntới chung vui cùng chúng mình!\n` +
+    (weddingEvent.id === `nhagai` ? `Bữa cơm thân mật` : `Lễ thành hôn`) +
     `\nđược tổ chức vào ngày`,
   "12:275": weddingConfig.couple.bride.shortName,
   "12:276": weddingConfig.couple.groom.shortName,
@@ -21519,7 +21503,7 @@ var weddingTextOverrides = {
   "12:394": weddingCopy.sideBride,
   "12:374": weddingCopy.fName,
   "12:389": weddingCopy.fSide,
-  "12:410": `Sự hiện diện của mọi người là niềm vinh hạnh cho chúng mình`,
+  "12:410": `Sự hiện diện của quý khách là niềm vinh hạnh cho chúng mình`,
 };
 for (let weddingText of ua.texts)
   if (
@@ -21533,15 +21517,29 @@ for (let weddingText of ua.texts)
 // swap colours.
 if (weddingDay === `26`) {
   for (let e of ua.images)
+    // One column left of the 27th (340.5 -> 295), same row, so it follows the grid.
     e.id === `7:139` &&
       (e.m = [
-        [1, 0, 295],
-        [0, 1, 588.5],
+        [1, 0, e.m[0][2] - 45.5],
+        [0, 1, e.m[1][2]],
       ]);
   for (let e of ua.texts)
     (e.id === `7:130` && (e.src = `text-7-130-paper.svg`),
       e.id === `7:131` && (e.src = `text-7-131-ink.svg`));
 }
+// "Bữa cơm thân mật" (?dd=nhagai) is longer than "Lễ thành hôn": move the sprig
+// beside it further right so it does not cover the text.
+if (weddingEvent.id === `nhagai`)
+  for (let e of ua.images) {
+    e.id === `7:144` && (e.m[0][2] = 398);
+    // The bride's side has a two-step programme (16:00 Đón khách, 16:30 Khai tiệc):
+    // its own drawing, 654x505, same width, centred in the 486.5px slot of the full one.
+    e.id === `timeline` &&
+      ((e.src = `timeline-nhagai.png`),
+      (e.h = 270.3),
+      (e.m[1][2] += (486.5 - 270.3) / 2),
+      (e.alt = `16:00 Đón khách, 16:30 Khai tiệc`));
+  }
 // A long venue name (e.g. ?dd=nhagai) can set its own font size in config.js.
 for (let weddingText of ua.texts)
   weddingText.id === `12:288` &&
@@ -21702,9 +21700,12 @@ function Aa({ node: e, preview: t = !1, attached: n = !1 }) {
         });
   }
   let l =
-    t || n || r[1][2] < 700
+    t || n
       ? void 0
-      : [`7:168`, `12:395`, `12:345`, `12:323`].includes(o)
+      : // Top of the card: fades in once the opening slides are gone.
+        r[1][2] < 700
+        ? `fade`
+        : [`7:168`, `12:395`, `12:345`, `12:323`].includes(o)
         ? `draw`
         : o === `12:296`
           ? `paper`
@@ -21740,6 +21741,7 @@ function ja({ node: e, preview: t = !1, attached: n = !1 }) {
         : e.id === `12:274`
           ? `34px`
           : void 0,
+      fontWeight: e.id === `12:274` ? 600 : void 0,
       whiteSpace: e.src ? void 0 : `pre`,
       color: [
         `12:371`,
@@ -21757,7 +21759,7 @@ function ja({ node: e, preview: t = !1, attached: n = !1 }) {
     },
     children: (0, W.jsx)(`span`, {
       className: `ink-reveal`,
-      "data-arrival": !t && !n && e.y >= 700 ? `ink` : void 0,
+      "data-arrival": !t && !n ? (e.y >= 700 ? `ink` : `fade`) : void 0,
       children: e.src
         ? (0, W.jsxs)(W.Fragment, {
             children: [
@@ -21780,13 +21782,31 @@ function ja({ node: e, preview: t = !1, attached: n = !1 }) {
               }),
             ],
           })
-        : e.text,
+        : e.id === `12:274`
+          ? // Ceremony line 30% larger, last line in a lighter weight.
+            e.text.split(`\n`).map((l, k, a) =>
+              (0, W.jsx)(
+                `span`,
+                {
+                  style:
+                    k === a.length - 2
+                      ? { fontSize: `1.3em` }
+                      : k === a.length - 1
+                        ? { fontWeight: 400 }
+                        : void 0,
+                  children: k < a.length - 1 ? l + `\n` : l,
+                },
+                k,
+              ),
+            )
+          : e.text,
     }),
   });
 }
 function Ma() {
   let e = [...pa];
-  for (let t = 0; t < Math.min(5, e.length); t++) {
+  // Shuffle every photo (was the first 5) so each of them is shown.
+  for (let t = 0; t < e.length; t++) {
     let n = e.length - t,
       r = Math.floor(4294967296 / n) * n,
       i;
@@ -21795,7 +21815,7 @@ function Ma() {
     let a = t + (i % n);
     [e[t], e[a]] = [e[a], e[t]];
   }
-  return e.slice(0, Math.min(5, e.length));
+  return e;
 }
 function Na(e, t) {
   la(
@@ -21945,7 +21965,7 @@ function Pa() {
       weddingConfig.couple.bride.shortName;
   return (0, W.jsx)(`a`, {
     className: `hit`,
-    style: ka(52, 2694, 164, 43),
+    style: ka(52, 2654, 164, 43),
     href:
       `https://calendar.google.com/calendar/render?action=TEMPLATE` +
       `&text=` +
@@ -22039,7 +22059,7 @@ function Fa({ onNameChange: e }) {
     children: [
       (0, W.jsxs)(`fieldset`, {
         className: `choices`,
-        style: ka(38, 3204.5, 364, 118),
+        style: ka(38, 3164.5, 364, 118),
         children: [
           (0, W.jsx)(`legend`, {
             className: `sr-only`,
@@ -22081,7 +22101,7 @@ function Fa({ onNameChange: e }) {
         id: `guest-name`,
         className: `name-input`,
         "data-arrival": `field`,
-        style: ka(49, 3420.5, 353, 56),
+        style: ka(49, 3380.5, 353, 56),
         name: `name`,
         autoComplete: `name`,
         maxLength: 120,
@@ -22093,7 +22113,7 @@ function Fa({ onNameChange: e }) {
       }),
       (0, W.jsxs)(`fieldset`, {
         className: `choices`,
-        style: ka(38, 3574.5, 364, 118),
+        style: ka(38, 3534.5, 364, 118),
         children: [
           (0, W.jsx)(`legend`, {
             className: `sr-only`,
@@ -22135,7 +22155,7 @@ function Fa({ onNameChange: e }) {
         id: `guest-wish`,
         className: `wish-input`,
         "data-arrival": `field`,
-        style: ka(78, 3830.5, 284, 128),
+        style: ka(78, 3790.5, 284, 128),
         name: `wish`,
         maxLength: 1e3,
         value: s,
@@ -22145,7 +22165,7 @@ function Fa({ onNameChange: e }) {
       }),
       (0, W.jsx)(`button`, {
         className: `send`,
-        style: ka(126, 3979.5, 188, 42),
+        style: ka(126, 3939.5, 188, 42),
         disabled: f,
         type: `submit`,
         children: f ? weddingCopy.sending : weddingCopy.submit,
@@ -22155,7 +22175,7 @@ function Fa({ onNameChange: e }) {
         id: `rsvp-status`,
         role: `status`,
         "aria-live": `polite`,
-        style: ka(60, 4028.5, 320, 26),
+        style: ka(60, 3988.5, 320, 26),
         children: u || ``,
       }),
     ],
@@ -22177,7 +22197,7 @@ function Ia() {
   return (0, W.jsx)(`div`, {
     className: `countdown`,
     "data-arrival": `paper`,
-    style: ka(51, 4194.5, 338, 100),
+    style: ka(51, 4154.5, 338, 100),
     "aria-label": weddingCopy.whenTitle + ` · ` + weddingDateLabel,
     children:
       n === 0
@@ -22272,6 +22292,41 @@ function La() {
         () => e.disconnect()
       );
     }, [a]),
+    // Once the card is open, scroll the page down slowly by itself. Any touch, wheel,
+    // key or click from the guest stops it for good; reduced-motion users skip it.
+    (0, l.useEffect)(() => {
+      if (a !== `done` || matchMedia(`(prefers-reduced-motion:reduce)`).matches)
+        return;
+      let e = 0,
+        t = 0,
+        n = scrollY,
+        r = 0,
+        i = !1,
+        u = (o) => {
+          if (i) return;
+          t || (t = o);
+          let s = Math.min(o - t, 100);
+          t = o;
+          // Speed in px per second, eased in over the first 1.5s.
+          r = Math.min(r + s / 1500, 1);
+          n += (45 * r * s) / 1000;
+          let c = document.documentElement.scrollHeight - innerHeight;
+          if (n >= c) return void scrollTo({ top: c, behavior: `instant` });
+          (scrollTo({ top: n, behavior: `instant` }), (e = requestAnimationFrame(u)));
+        },
+        d = () => {
+          ((i = !0), cancelAnimationFrame(e), f());
+        },
+        p = [`wheel`, `touchstart`, `pointerdown`, `keydown`],
+        f = () => p.forEach((e) => removeEventListener(e, d));
+      p.forEach((e) => addEventListener(e, d, { passive: !0 }));
+      let m = setTimeout(() => {
+        e = requestAnimationFrame(u);
+      }, 800);
+      return () => {
+        ((i = !0), clearTimeout(m), cancelAnimationFrame(e), f());
+      };
+    }, [a]),
     Na(g, a === `done`),
     _a(g, a === `done`));
   let b = () => {
@@ -22297,14 +22352,17 @@ function La() {
           yPercent: -50,
           y: 24,
           scale: 0.94,
-          rotation: (e) => [-5, 4, -3, 5, -2][e],
+          rotation: (e) => [-5, 4, -3, 5, -2, 3][e % 6],
           clipPath: `inset(100% 0% 0% 0%)`,
         });
         let t = Ai.timeline({
           onComplete: () => {
             (o(`done`), g.current?.focus({ preventScroll: !0 }));
           },
-        });
+        }),
+          mid = (e.length - 1) / 2,
+          // Spacing factor: 1 with 5 photos, smaller with more.
+          k = 4 / Math.max(4, e.length - 1);
         ((y.current = t),
           e.forEach((e, n) =>
             t.to(
@@ -22313,21 +22371,22 @@ function La() {
                 clipPath: `inset(0% 0% 0% 0%)`,
                 scale: 1,
                 y: 0,
-                rotation: (n - 2) * 1.5,
+                rotation: (n - mid) * 1.5,
                 duration: 1.05,
                 ease: ba,
               },
-              n * 0.48,
+              // Same total deal time as with 5 photos, so the fan still starts at 2.95s.
+              n * 0.48 * k,
             ),
           ));
-        let n = Math.min(innerWidth * 0.15, 110);
+        let n = Math.min(innerWidth * 0.15, 110) * k;
         return (
           t.to(
             e,
             {
-              x: (e) => (e - 2) * n,
-              y: (e) => Math.abs(e - 2) * 15 - 15,
-              rotation: (e) => (e - 2) * 9,
+              x: (e) => (e - mid) * n,
+              y: (e) => Math.abs(e - mid) * 15 - 15,
+              rotation: (e) => (e - mid) * 9,
               duration: 0.65,
               ease: ba,
             },
@@ -22337,15 +22396,15 @@ function La() {
             t.to(
               e,
               {
-                x: (n - 2) * Math.max(innerWidth * 0.52, 260),
-                y: n === 2 ? -innerHeight * 0.9 : innerHeight * 0.35,
-                rotation: (n - 2) * 22,
+                x: (n - mid) * Math.max(innerWidth * 0.52, 260),
+                y: Math.abs(n - mid) < 1 ? -innerHeight * 0.9 : innerHeight * 0.35,
+                rotation: (n - mid) * 22,
                 scale: 0.97,
                 opacity: 0,
                 duration: 0.7,
                 ease: ya,
               },
-              3.85 + Math.abs(n - 2) * 0.06,
+              3.85 + Math.abs(n - mid) * 0.06,
             ),
           ),
           t.to(
@@ -22378,7 +22437,7 @@ function La() {
           inert: a !== `done`,
           style: {
             width: 440 * r,
-            height: 5006.5 * r, // was 5350; gaps closed, top gap 10px smaller
+            height: 4966.5 * r, // was 5350; gaps closed, top gap 10px smaller, +40 for the invitation line, -80 under the venue
             opacity: a === `welcome` ? 0 : 1,
           },
           children: (0, W.jsxs)(`div`, {
@@ -22395,7 +22454,7 @@ function La() {
               (0, W.jsx)(Pa, {}),
               (0, W.jsx)(`a`, {
                 className: `hit`,
-                style: ka(226, 2694, 164, 43),
+                style: ka(226, 2654, 164, 43),
                 // The event's own Maps link when config.js has one.
                 href:
                   weddingEvent.mapUrl ||

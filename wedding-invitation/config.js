@@ -132,7 +132,7 @@ window.WEDDING = {
     // Landscape, two portraits, landscape, two portraits: daylight garden first, then golden hour and sunset by the lake.
     album: [
       {
-        src: "assets/images/album/04.jpg",
+        src: "assets/images/album/04.png",
         orientation: "portrait",
         caption: null,
       },

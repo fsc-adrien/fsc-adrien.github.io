@@ -79,9 +79,8 @@ window.WEDDING = {
       },
       lunarShort: "18.11",
       lunarYear: { vi: "Năm Bính Ngọ", en: "Year of the Horse" },
-      venue: "Thôn Hai Bà Trưng, Văn Giang, Hưng Yên",
-      venueSize: 18, // px; the venue line is 28.1px on the main card
-      address: "", // '' leaves the address line under the venue empty
+      venue: "Tư gia nhà gái",
+      address: "Thôn Hai Bà Trưng, Văn Giang, Hưng Yên",
       mapUrl: "https://maps.app.goo.gl/JQpgV9iTpvSZjpFj7",
       dressCode: null,
     },
@@ -116,43 +115,38 @@ window.WEDDING = {
      Album: add one line per photo. orientation: 'portrait' or 'landscape'.
      Placeholder tiles are shown automatically while `album` is empty. */
   photos: {
-    hero: "assets/images/hero.jpg",
+    hero: "assets/images/album/slide-1.webp",
     heroAlt: {
       vi: "Ảnh cưới của Đức Thiện và Ngọc Trâm",
       en: "Đức Thiện and Ngọc Trâm",
     },
-    // Landscape, two portraits, landscape, two portraits: daylight garden first, then golden hour and sunset by the lake.
+    // Opening slides: hero first, then these (all 933x1400, 2:3 portrait).
     album: [
       {
-        src: "assets/images/album/04.jpg",
+        src: "assets/images/album/slide-2.webp",
         orientation: "portrait",
         caption: null,
       },
       {
-        src: "assets/images/album/02.jpg",
+        src: "assets/images/album/slide-3.webp",
         orientation: "portrait",
         caption: null,
       },
       {
-        src: "assets/images/album/03.jpg",
+        src: "assets/images/album/slide-4.webp",
         orientation: "portrait",
         caption: null,
       },
-      // {
-      //   src: "assets/images/album/01.webp",
-      //   orientation: "landscape",
-      //   caption: null,
-      // },
-      // {
-      //   src: "assets/images/album/01.webp",
-      //   orientation: "portrait",
-      //   caption: null,
-      // },
-      // {
-      //   src: "assets/images/album/01.webp",
-      //   orientation: "portrait",
-      //   caption: null,
-      // },
+      {
+        src: "assets/images/album/slide-5.webp",
+        orientation: "portrait",
+        caption: null,
+      },
+      {
+        src: "assets/images/album/slide-6.webp",
+        orientation: "portrait",
+        caption: null,
+      },
     ],
     // Layout used for placeholders while the album is empty (8 tiles).
     placeholderLayout: [
