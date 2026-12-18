@@ -1301,7 +1301,9 @@ body.open .sandwich-menu {
 .page-header .breadcrumb li a {
   color: #fff;
 }
+.page-header h1,
 .page-header h2 {
+  font-family: "Poppins", sans-serif;
   font-weight: 800;
   color: #fff;
   font-size: 54px;

@@ -9,7 +9,7 @@ Paths are relative to the repo root. "Entry point" means a URL a visitor or craw
 │   prices.html, our-offices.html, press-releases.html,
 │   clients.html, career.html, faq.html, case-studies.html,
 │   contact.html, services.html, showcases.html,
-│   adrien.html, wedding.html, 404-error.html  # Standalone corporate pages (entry points)
+│   adrien.html, wedding.html, 404.html  # Standalone corporate pages (entry points)
 ├── service-ecommerce-solutions.html,
 │   service-it-consulting.html,
 │   service-software-development.html          # Flagship service landing pages
@@ -18,7 +18,7 @@ Paths are relative to the repo root. "Entry point" means a URL a visitor or craw
 │   news-sidebar-nosidebar.html, news-single-*.html  # Legacy Envato demo "news" pages (still linked from main nav)
 ├── blog-*.html                  # 301-style meta-refresh stubs → /blog/blog-*.html (SEO redirect shims)
 ├── blogs.html                   # Also a redirect/stub to the real blog listing
-├── blogs-sitemap.xml, sitemap.xml, robots.txt   # SEO files
+├── blogs-sitemap.xml, sitemap.xml, robots.txt, llms.txt   # SEO / AI-crawler files
 ├── CNAME                        # GitHub Pages custom domain: fsc-software.com
 ├── .htaccess                    # Apache config — inert on GitHub Pages (see known issues)
 ├── google-verification.html     # Search-console-style verification stub
@@ -50,7 +50,7 @@ Paths are relative to the repo root. "Entry point" means a URL a visitor or craw
 │   └── claude/tasks/            # Empty directory (no files)
 ├── docs/project-profile/        # ← THIS profile (current source of truth for architecture/conventions)
 │
-├── .github/workflows/           # jekyll-gh-pages.yml and static.yml — both deploy to GitHub Pages on push to main
+├── .github/workflows/           # static.yml — the only deploy workflow (filtered rsync → GitHub Pages)
 ├── .claude/                     # launch.json (local dev server configs), settings.local.json (permissions)
 ├── .vscode/                     # Editor config (Unverified contents beyond presence)
 ├── .venv/                       # Local Python virtualenv, stdlib-only (not a project dependency manifest)
@@ -65,9 +65,9 @@ Paths are relative to the repo root. "Entry point" means a URL a visitor or craw
 
 - **Homepage**: [index.html](../../index.html).
 - **Blog index**: [blog/blogs.html](../../blog/blogs.html) (root-level `blogs.html` just redirects here — `Unverified` exact redirect mechanism without re-reading it, but it follows the same pattern as the `blog-*.html` stubs).
-- **Individual blog posts**: `blog/blog-<slug>.html` (39 files).
+- **Individual blog posts**: `blog/blog-<slug>.html` (37 real posts; `blog-cloud-computing-new`, `blog-devops-new`, `blog-microservices-new` are redirect stubs to their originals).
 - **Wedding invitation**: [wedding.html](../../wedding.html) at the repo root, and [wedding-invitation/index.html](../../wedding-invitation/index.html) as the standalone project's own entry point.
-- **404 page**: [404-error.html](../../404-error.html) — `Unverified` whether GitHub Pages is configured to actually serve this as the custom 404 (that requires a file literally named `404.html` at the root for GitHub Pages' built-in behavior; this file is named `404-error.html`, so the custom-404 wiring should be double-checked before relying on it).
+- **404 page**: [404.html](../../404.html) — GitHub Pages custom 404; uses `<base href="/">` so it renders at any URL depth.
 
 ## Configuration locations
 
@@ -75,7 +75,7 @@ Paths are relative to the repo root. "Entry point" means a URL a visitor or craw
 - [.github/workflows/*.yml](../../.github/workflows/) — CI/CD.
 - [package.json](../../package.json) — npm metadata (minimal, and partly inaccurate — see [13-known-issues-and-tech-debt.md](13-known-issues-and-tech-debt.md)).
 - [.htaccess](../../.htaccess) — Apache-only config, inert on the current host.
-- [robots.txt](../../robots.txt), [sitemap.xml](../../sitemap.xml), [blogs-sitemap.xml](../../blogs-sitemap.xml) — SEO/crawler configuration.
+- [robots.txt](../../robots.txt), [sitemap.xml](../../sitemap.xml), [blogs-sitemap.xml](../../blogs-sitemap.xml), [llms.txt](../../llms.txt) — SEO/crawler configuration. Sitemaps list only pages with real content (template/filler pages are left out), with `lastmod` taken from the last git commit of each file. `robots.txt` explicitly allows AI search crawlers (OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended, GPTBot, …).
 - [.claude/launch.json](../../.claude/launch.json), [.claude/settings.local.json](../../.claude/settings.local.json) — local dev/tooling config for this workspace.
 - `config.js` at the repo root — **this is the wedding invitation's content config, not the FSC site's**. There is no equivalent app-level config for the FSC corporate site; all its content is inline in each HTML file.
 

@@ -1,0 +1,39 @@
+# FSC Software
+
+> FSC Software is an IT outsourcing and custom software development company headquartered in Hanoi, Vietnam. It provides dedicated development teams, staff augmentation and fixed-price projects in software development, e-commerce platforms and IT consulting for clients in the US, Europe, Australia and Asia-Pacific.
+
+Key facts (as published on fsc-software.com):
+
+- Headquarters: 12th Floor, 111 Y Lan Street, Phu Thi Ward, Ha Noi, Vietnam (UTC+7)
+- Contact: sales@fsc-software.com, +84 969 005 169
+- Engagement models: Dedicated Team (monthly retainer), Staff Augmentation (time and materials), Fixed-Price Project
+- Pricing: individual developers from $25/hour; dedicated teams of 5–10 engineers typically $15,000–$50,000/month; fixed-price projects quoted after a free technical assessment
+- Time-zone overlap: developers available 8 AM–12 PM EST for US clients
+- Onboarding: 2–4 weeks from first contact to a coding team; single specialists in 5–7 business days
+- Technology: React, Vue.js, Angular, Node.js, Java Spring Boot, Python/FastAPI, .NET Core, iOS/Swift, Android/Kotlin, React Native, Flutter, AWS, Azure, GCP, Kubernetes, Docker, Terraform, Shopify Plus, BigCommerce, WooCommerce
+- Selected projects: Flow Alkaline Spring Water (Shopify), TPBank Partner (mobile app), Scoot Airlines (mobile app), Streem (HubSpot CMS), Dr.JOY (web calendar service), Splash NZ (BigCommerce)
+
+## Services
+
+- [Software Development Outsourcing](https://fsc-software.com/service-software-development.html): dedicated teams and custom software development for global enterprises
+- [E-commerce Solutions](https://fsc-software.com/service-ecommerce-solutions.html): Shopify Plus, BigCommerce and custom e-commerce platform development
+- [IT Consulting & Digital Transformation](https://fsc-software.com/service-it-consulting.html): cloud migration, microservices, DevOps, AI/ML strategy and compliance
+
+## Industries
+
+- [FinTech Software Development](https://fsc-software.com/solutions/fintech-software-development.html)
+- [Healthcare IT Outsourcing](https://fsc-software.com/solutions/healthcare-it-outsourcing.html)
+- [Retail & E-commerce Enterprise Solutions](https://fsc-software.com/solutions/retail-ecommerce-enterprise.html)
+
+## Company
+
+- [About FSC Software](https://fsc-software.com/about-us.html)
+- [IT Outsourcing FAQ](https://fsc-software.com/faq.html): pricing, team size, engagement models, quality, time zones, compliance and IP protection
+- [Case Studies](https://fsc-software.com/case-studies.html)
+- [Contact](https://fsc-software.com/contact.html)
+- [Careers](https://fsc-software.com/career.html)
+
+## Blog
+
+- [Software Outsourcing in Vietnam](https://fsc-software.com/blog/blog-software-outsourcing-vietnam.html): guide to outsourcing software development to Vietnam
+- [All articles](https://fsc-software.com/blog/blogs.html)

@@ -1,23 +1,28 @@
+# robots.txt for https://fsc-software.com
+
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /private/
-Disallow: /cgi-bin/
-Disallow: /docs/
-Disallow: /scripts/
-Disallow: /templates/
-Disallow: /scss/
 
-# Crawl delay
-Crawl-delay: 1
+# AI search and answer engines: explicitly allowed so FSC Software can be
+# cited in ChatGPT Search, Perplexity, Claude, Gemini and Copilot answers.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: GPTBot
+Allow: /
 
-# Sitemaps
-Sitemap: https://fsc-software.com/sitemap.xml
-Sitemap: https://fsc-software.com/blogs-sitemap.xml
-
-# Block bad bots
+# Bot traffic limits
 User-agent: MJ12bot
 Disallow: /
 
 User-agent: AhrefsBot
 Crawl-delay: 10
+
+Sitemap: https://fsc-software.com/sitemap.xml
+Sitemap: https://fsc-software.com/blogs-sitemap.xml
