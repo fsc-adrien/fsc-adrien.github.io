@@ -21337,7 +21337,11 @@ function _a(e, t) {
           let t = Array.from(e.current.querySelectorAll(`[data-arrival]`)),
             n = t.filter((e) => !e.dataset.arrived),
             r = new Map(),
-            i = new Map();
+            i = new Map(),
+            // The first observer callback holds everything already on the first
+            // screen when the card opens. It is revealed as one top-to-bottom
+            // sequence, so lower items (the quote, the house) wait for the top.
+            firstScreen = !0;
           for (let e of n) {
             let t = e.dataset.arrival;
             t === `ink` || t === `draw`
@@ -21355,15 +21359,28 @@ function _a(e, t) {
           }
           let a = new IntersectionObserver(
             (e) => {
-              e.filter((e) => e.isIntersecting)
-                .sort(
-                  (e, t) => e.boundingClientRect.top - t.boundingClientRect.top,
-                )
-                .forEach((e, t) => {
+              let staged = firstScreen,
+                shown = e
+                  .filter((e) => e.isIntersecting)
+                  .sort(
+                    (e, t) => e.boundingClientRect.top - t.boundingClientRect.top,
+                  ),
+                fades = shown.filter(
+                  (e) => r.get(e.target).dataset.arrival === `fade`,
+                ).length,
+                // 0.6s after the last top item starts fading in.
+                afterFades =
+                  fades > 0 ? 0.3 + Math.min(fades - 1, 14) * 0.2 + 0.6 : 0.3,
+                later = 0;
+              firstScreen = !1;
+              shown.forEach((e, t) => {
                   let n = r.get(e.target),
                     i = n.dataset.arrival;
                   (a.unobserve(e.target), (n.dataset.arrived = `true`));
-                  let o = (t % 5) * 0.06;
+                  let o =
+                    staged && i !== `fade`
+                      ? afterFades + later++ * 0.15
+                      : (t % 5) * 0.06;
                   i === `ink` || i === `draw`
                     ? Ai.to(n, {
                         clipPath: `inset(0% 0% 0% 0%)`,
