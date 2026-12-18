@@ -207,25 +207,6 @@ a { color: inherit; }
 /* =====================================================================
    FLOATING CONTROLS
    ===================================================================== */
-.controls {
-  position: fixed; z-index: 40;
-  top: max(12px, env(safe-area-inset-top)); right: 12px;
-}
-.lang {
-  display: flex;
-  background: rgba(250, 247, 242, .88);
-  border: 1px solid var(--gold-line);
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-}
-.lang button {
-  min-width: 44px; min-height: 44px; padding: 0 10px;
-  background: none; border: 0;
-  font: 400 11px/1 var(--sans); letter-spacing: .2em;
-  color: var(--ink-soft);
-}
-.lang button[aria-pressed="true"] { color: var(--burgundy); font-weight: 500; }
-.lang button + button { border-left: 1px solid var(--gold-faint); }
-
 .music {
   position: fixed; z-index: 40;
   right: 14px; bottom: max(14px, env(safe-area-inset-bottom));
@@ -684,7 +665,6 @@ a.event__addr:hover span { text-decoration-color: var(--burgundy); }
 @media (min-width: 600px) {
   .card { max-width: 600px; }
   .section { padding-left: 48px; padding-right: 48px; }
-  .controls { top: 20px; right: 24px; }
   .music { right: 24px; bottom: 24px; }
 }
 

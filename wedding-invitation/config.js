@@ -2,9 +2,9 @@
    WEDDING CONFIG: edit everything here. No layout code changes needed.
    Every value marked  // TODO  is a placeholder for real content.
    Text fields that exist in both languages use { vi: '...', en: '...' }.
+   The card always shows the vi text; en is kept but not shown.
    ===================================================================== */
 window.WEDDING = {
-  defaultLang: "vi", // 'vi' or 'en'
   hashtag: "#DucThienNgocTram",
 
   couple: {

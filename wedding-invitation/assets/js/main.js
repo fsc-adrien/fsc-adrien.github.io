@@ -61,19 +61,8 @@
   document.documentElement.classList.add("js");
 
   /* ---------- Language ---------- */
-  function store(k, v) {
-    try {
-      if (v === undefined) return localStorage.getItem(k);
-      localStorage.setItem(k, v);
-    } catch (e) {
-      return null;
-    }
-  }
-  var lang = (function () {
-    var q = (location.search.match(/[?&]lang=(vi|en)/) || [])[1];
-    return q || store("wedding-lang") || C.defaultLang || "vi";
-  })();
-  if (!C.text[lang]) lang = "vi";
+  // The card is always Vietnamese; the English text in config.js is kept but unused.
+  var lang = "vi";
 
   function t(key) {
     return C.text[lang][key] != null ? C.text[lang][key] : C.text.vi[key];
@@ -157,12 +146,6 @@
     });
     $$("[data-names]").forEach(function (el) {
       el.innerHTML = namesHTML();
-    });
-    $$(".lang button").forEach(function (b) {
-      b.setAttribute(
-        "aria-pressed",
-        String(b.getAttribute("data-lang") === lang),
-      );
     });
     $("#gift-toggle").textContent = t(
       $("#gift-toggle").getAttribute("aria-expanded") === "true"
@@ -1105,7 +1088,6 @@
     function unlock() {
       cover.classList.add("is-leaving");
       document.body.classList.remove("is-locked");
-      $("#controls").hidden = false;
       musicBtn.hidden = musicBroken;
     }
     function finish() {
@@ -1181,17 +1163,9 @@
   }
   $("#open-invite").addEventListener("click", openInvite);
 
-  $$(".lang button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      lang = b.getAttribute("data-lang");
-      store("wedding-lang", lang);
-      applyText();
-    });
-  });
-
   /* ---------- Reveal on scroll ---------- */
   var booted = false;
-  // dir 'left' / 'right' slides the block in from that side. Re-renders (language switch) stay visible.
+  // dir 'left' / 'right' slides the block in from that side. Re-renders stay visible.
   function rv(dir) {
     return (
       "reveal" + (dir ? " reveal--" + dir : "") + (booted ? " is-visible" : "")

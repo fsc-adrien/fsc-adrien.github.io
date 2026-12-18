@@ -39,4 +39,4 @@ No project-specific browser extension, source-map-enabled dev build, or framewor
 
 ## Debugging the wedding-invitation side project
 
-Out of scope for this profile — see its own [README.md](../../wedding-invitation/README.md), which documents a `python3 -m http.server 8080` local preview flow and a `?lang=en` query param for language testing.
+Out of scope for this profile — see its own [README.md](../../wedding-invitation/README.md), which documents a `python3 -m http.server 8080` local preview flow.

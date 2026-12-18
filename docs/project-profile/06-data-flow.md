@@ -4,7 +4,7 @@ There is very little "data" in this project in the application-state sense — i
 
 ## How data enters the application
 
-1. **Visitor navigation** — a browser requests a static HTML file by URL; GitHub Pages returns the matching file (or a redirect-stub HTML file for moved URLs). No query-string-driven content on the FSC site itself (unlike the unrelated wedding page, which reads `?lang=en`/`?cal=page` — see [00-project-overview.md](00-project-overview.md)).
+1. **Visitor navigation** — a browser requests a static HTML file by URL; GitHub Pages returns the matching file (or a redirect-stub HTML file for moved URLs). No query-string-driven content on the FSC site itself (unlike the unrelated wedding page, which reads `?dd=<variant>`/`?cal=page` — see [00-project-overview.md](00-project-overview.md)).
 2. **Contact form submission** — a visitor fills in name/email/subject/message in [contact.html](../../contact.html); `js/contact.form.min.js` intercepts submit and POSTs via AJAX. **This is currently a dead end** — see "Known breakage" below.
 3. **Search box** — a client-side search input exists in the nav (`<form><input type="search" ...>`), but based on the markup alone it's `Unverified`/likely a non-functional placeholder (no backend or client-side index found for it).
 4. **Editorial content** — all page copy (services, blog posts, case studies, FAQ) is authored directly into HTML files by a human/Claude session editing the repo; there is no CMS, headless or otherwise.
