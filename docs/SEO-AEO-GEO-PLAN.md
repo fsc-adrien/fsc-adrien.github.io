@@ -25,6 +25,17 @@
 - Homepage: `streem_web` 1.9 MB → 118 KB, `drjoy_web` 1.0 MB → 127 KB (JPEG); lazy-load 25 ảnh dưới màn hình đầu.
 - Sitemap viết lại (14 trang + 37 bài, `lastmod` theo git, bỏ URL 404 và trang filler); `robots.txt` cho phép rõ AI crawler, bỏ `Crawl-delay` chung; thêm `llms.txt`.
 
+**2026-12-18, đợt 2 (chưa commit):**
+
+- Schema: mọi node FSC Software (Organization, ProfessionalService, author/publisher của Article, provider của Service) dùng chung `@id` `https://fsc-software.com/#organization`; thêm `WebSite` ở homepage; `BreadcrumbList` trên 50 trang.
+- Homepage thiếu thẻ `</head>` (lỗi cũ), đã thêm.
+- 31 bài có ngày giả "January 1, 2024" đổi thành ngày bài xuất hiện lần đầu trong git (April 9, 2026), cả trên trang lẫn `datePublished`; `dateModified` lấy theo lần sửa nội dung gần nhất.
+- Internal link: cuối 37 bài blog có khối "How FSC Software can help", trỏ tới trang dịch vụ/ngành phù hợp và bài pillar Vietnam outsourcing; bỏ hàng tag bị lặp ở 29 bài.
+- AEO: FAQ hiển thị sẵn (không accordion) + `FAQPage` schema trên 3 trang service và 3 trang solutions (25 câu), chỉ dùng thông tin đã có trên site.
+- Sửa breadcrumb "Corpration" thành "Company" ở 27 trang.
+
+**Mâu thuẫn dữ kiện cần bạn xác nhận (quan trọng cho GEO):** trang Software Development ghi "300+ developers across India, Vietnam, and Romania"; FAQ ghi đội ngũ ở Hà Nội với "200+ engineer"; schema và `llms.txt` mô tả công ty chỉ ở Hà Nội. Cần một bộ số liệu đúng để dùng thống nhất.
+
 **Phát hiện thêm khi sửa:** `team-members`, `our-offices`, `press-releases`, `showcases`, `prices`, `services`, `clients`, `mission-vision` vẫn là **nội dung mẫu giả** (10 "Peter Abramers", 6 văn phòng NY/Ukraine với địa chỉ Wisconsin, báo chí "NEW YORK TIMES" giả…). Đã loại khỏi sitemap, nhưng các trang này vẫn được link và vẫn index được. Cần bạn quyết định: viết nội dung thật, hay `noindex`/xoá.
 
 **Còn chờ bạn:** mục 0.1–0.4 (tài khoản), 0.6 (trang cưới), 0.7 + các trang filler ở trên, thông tin mục D. Kiểm tra GitHub → Settings → Pages → Source = **GitHub Actions**.

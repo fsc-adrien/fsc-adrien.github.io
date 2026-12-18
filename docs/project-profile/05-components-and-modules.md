@@ -15,7 +15,7 @@ There is no component framework; "components" here means recurring markup/JS/scr
 
 | Component | Responsibility | Source | Inputs/Outputs |
 |---|---|---|---|
-| `blog/blog-*.html` (39 files) | One article per file: full head/SEO + JSON-LD `Article` schema + article body + author byline + tags | [blog/](../../blog/) | Byline links to [authors/nguyen-minh-duc.html](../../authors/nguyen-minh-duc.html) — the only author page that exists, referenced by every post (`Confirmed` via grep) |
+| `blog/blog-*.html` (37 posts + 3 redirect stubs) | One article per file: full head/SEO + JSON-LD `Article` (publisher/author linked to `#organization`) + `BreadcrumbList` + article body + byline + an `<aside class="post-related-services">` block ("How FSC Software can help", links to the matching service/solution pages and the Vietnam outsourcing pillar post) + tags | [blog/](../../blog/) | Byline links to [authors/nguyen-minh-duc.html](../../authors/nguyen-minh-duc.html) — the only author page that exists, referenced by every post (`Confirmed` via grep) |
 | `blog/blogs.html` | Blog index/listing page | [blog/blogs.html](../../blog/blogs.html) | Links out to each post |
 | Root `blog-*.html` + `blogs.html` | Redirect stubs for old URLs | [blog-ai-revolution.html](../../blog-ai-revolution.html) etc. | Meta-refresh + canonical pointing into `/blog/` |
 | `templates/layout.hbs` | Intended master layout for generated blog pages | [templates/layout.hbs](../../templates/layout.hbs) | Expects `{{title}}, {{description}}, {{keywords}}, {{breadcrumb}}, {{date}}, {{tags}}, {{content}}, {{filename}}` — see `scripts/build.js` |
@@ -56,3 +56,9 @@ There is no component framework; "components" here means recurring markup/JS/scr
 
 - **None of the above is abstracted into a reusable template/partial for the live site.** "Reuse" today means copy-pasting an existing page and editing it — this is the actual, current pattern for adding a new page, not a documented ideal.
 - The only genuine reuse mechanism in the repo is the Handlebars partial system in `templates/`, and it is not operable right now.
+
+## SEO components (added 2026-12-18)
+
+- **Shared organization entity**: every JSON-LD node for FSC Software (`Organization`, `ProfessionalService`, Article `author`/`publisher`, Service `provider`) carries `"@id": "https://fsc-software.com/#organization"`, so search engines and AI crawlers merge them into one entity. The homepage also has a `WebSite` node (`#website`). Keep the `@id` on any new schema that names FSC Software.
+- **BreadcrumbList** JSON-LD on every real page (blog posts: Home → Blog → post).
+- **Page FAQ**: the 3 `service-*.html` pages and the 3 `solutions/` pages have a visible `<section class="page-faq" id="faq">` before the tag row, mirrored one-to-one in a `FAQPage` JSON-LD block in `<head>`. When editing a question or answer, change both. Answers only restate facts published elsewhere on the site.

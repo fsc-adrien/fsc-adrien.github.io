@@ -52,3 +52,11 @@ No formal accessibility documentation or audit exists. Observed, partial accessi
 - `role="tablist"` / `role="tabpanel"` / `aria-labelledby` on the FAQ accordion ([faq.html](../../faq.html)).
 - `alt` attributes present on at least some images (e.g. logo: `alt="FSC Software - white logo"`), but **not verified to be present/meaningful on all images** — treat full image-alt coverage as `Unknown` until audited.
 - No skip-navigation link, no visible focus-state audit, no ARIA landmark roles (`<header>`/`<nav>`/`<main>`) consistently confirmed across pages — flag as an area for future accessibility review rather than an implemented practice.
+
+## Content components added for SEO (2026-12-18)
+
+Defined directly in `css/style.css` (not in `scss/`):
+
+- `.post-single .post-related-services`: light grey (`#f5f6f8`) box with a 4px `#fdbf43` left border, heading, link list and a yellow `.related-cta` button. Used at the end of every blog post.
+- `.page-faq` / `.faq-item`: plain, always-visible Q&A list (no accordion, so the answers are readable by crawlers and answer engines), separated from the article by a `#eaebee` top border.
+- `.page-header h1` shares the `.page-header h2` banner style (Poppins 800, 54px, white), so pages can use a real H1 in the banner without a visual change.

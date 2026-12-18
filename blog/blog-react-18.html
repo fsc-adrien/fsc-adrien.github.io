@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "React 18: New Features and Concurrent Rendering - FSC Software Blog",
-    "description": "React 18 concurrent rendering explained: automatic batching, transitions, Suspense and how time-slicing keeps large React interfaces responsive.",
-    "url": "https://fsc-software.com/blog/blog-react-18.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "React 18: New Features and Concurrent Rendering - FSC Software Blog",
+  "description": "React 18 concurrent rendering explained: automatic batching, transitions, Suspense and how time-slicing keeps large React interfaces responsive.",
+  "url": "https://fsc-software.com/blog/blog-react-18.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-react-18.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-react-18.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "React 18: New Features and Concurrent Rendering",
+      "item": "https://fsc-software.com/blog/blog-react-18.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -202,10 +230,19 @@
 <p><strong>useTransition:</strong> isPending, startTransition(callback). Marks state update low-priority. Example: search field → setState in onChange (high-priority, immediate response) → startTransition searches database (low-priority, deferred). User types smoothly, search results update after. startTransition prevents UI blocking. <strong>useDeferredValue(value):</strong> Similar but for derived state. Example: expensive list filter: value(input) high-priority, deferredValue (filtered list) low-priority. Decouples urgent updates (input focus, cursor position) from expensive computations. useId() generates consistent IDs across server/client for form inputs, avoiding hydration mismatches. useInsertionEffect() fires before ALL effects, used by CSS-in-JS libraries injecting styles into DOM head.</p>
 
 <h3>Upgrade Path and Breaking Changes</h3>
-<p>React 16 → 17 → 18 migrations: Root API changes (createRoot vs ReactDOM.render). Automatic batching breaks code assuming synchronous rendering (flushSync workaround). Suspense for data only works with compatible libraries (Next.js, Remix). StrictMode renders components twice in development (detecting side effects). Legacy APIs deprecated (findDOMNode, string refs). Performance gains: 30-50% faster renders on complex UIs (1000+ components), 80% faster for list updates with keys. Memory usage: similar (React Fiber still ~5MB bundle).</p><div class="post-tags">
-          <a href="blogs.html">React</a>
-          <a href="blogs.html">Frontend</a>
-        </div>
+<p>React 16 → 17 → 18 migrations: Root API changes (createRoot vs ReactDOM.render). Automatic batching breaks code assuming synchronous rendering (flushSync workaround). Suspense for data only works with compatible libraries (Next.js, Remix). StrictMode renders components twice in development (detecting side effects). Legacy APIs deprecated (findDOMNode, string refs). Performance gains: 30-50% faster renders on complex UIs (1000+ components), 80% faster for list updates with keys. Memory usage: similar (React Fiber still ~5MB bundle).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Need engineers who already work with this stack? FSC Software provides dedicated development teams and staff augmentation from Hanoi, Vietnam, with working-hour overlap for US and European clients.</p>
+          <ul>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="../service-ecommerce-solutions.html">E-commerce Solutions</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Containerization and Docker: Modern Application Deployment - FSC Software Blog",
-    "description": "Docker and containerization explained: images, layers, Dockerfiles, multi-stage builds and how containers simplify modern application deployment.",
-    "url": "https://fsc-software.com/blog/blog-docker-containers.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Containerization and Docker: Modern Application Deployment - FSC Software Blog",
+  "description": "Docker and containerization explained: images, layers, Dockerfiles, multi-stage builds and how containers simplify modern application deployment.",
+  "url": "https://fsc-software.com/blog/blog-docker-containers.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-docker-containers.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-docker-containers.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Containerization and Docker: Modern Application Deployment",
+      "item": "https://fsc-software.com/blog/blog-docker-containers.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -208,10 +236,19 @@
 <p>Container stats: docker stats shows CPU%, memory%, network I/O per container (real-time monitoring). Prometheus integration: exporters collect metrics (cpu, memory, network, disk), scrape every 15s. Structured logging: docker logs with json-file driver (journald, splunk, awslogs options). Log rotation: docker run --log-opt max-size=10m --log-opt max-file=3 prevents disk overflow. ELK Stack: Elasticsearch (storage), Logstash (parsing), Kibana (visualization). Example: all container logs sent to centralized ELK, search queries find errors across fleet. Tracing: Jaeger captures request flows across containers (microservices debugging). APM: New Relic/DataDog integrate with Docker (observe performance anomalies). Alerting: Prometheus alert rules trigger when CPU >80% sustained (5 minute window). Runbook automation: CloudFormation/Terraform auto-remediate (restart stuck container).</p>
 
 <h3>Production Deployment and CI/CD Integration</h3>
-<p>Container registry in CI/CD: GitHub Actions workflow builds Docker image on push, pushes to ECR (automated). Example: on: [push], jobs: build, steps: checkout, build image (docker build -t app:sha-$(git rev-parse --short HEAD)), login ECR, push to registry. Kubernetes deployment: kubectl apply -f deployment.yaml deploys image (pull from registry, create replicas). Blue-green deployment: maintain two identical production environments (blue=current, green=new). Switch traffic: update load balancer to point to green (instant rollback if issues). Canary deployment: 5% traffic → new version, 95% → old version, monitor metrics (error rate, latency), gradually shift to 100% or rollback. Docker in Docker: CI pipeline runs docker build inside container (nested Docker, requires /var/run/docker.sock mount). Registry cleanup: remove images older than 30 days (cost optimization).</p><div class="post-tags">
-          <a href="blogs.html">Docker</a>
-          <a href="blogs.html">Containers</a>
-        </div>
+<p>Container registry in CI/CD: GitHub Actions workflow builds Docker image on push, pushes to ECR (automated). Example: on: [push], jobs: build, steps: checkout, build image (docker build -t app:sha-$(git rev-parse --short HEAD)), login ECR, push to registry. Kubernetes deployment: kubectl apply -f deployment.yaml deploys image (pull from registry, create replicas). Blue-green deployment: maintain two identical production environments (blue=current, green=new). Switch traffic: update load balancer to point to green (instant rollback if issues). Canary deployment: 5% traffic → new version, 95% → old version, monitor metrics (error rate, latency), gradually shift to 100% or rollback. Docker in Docker: CI pipeline runs docker build inside container (nested Docker, requires /var/run/docker.sock mount). Registry cleanup: remove images older than 30 days (cost optimization).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Planning a cloud, DevOps, data or AI initiative? FSC Software's consultants and engineering teams help enterprises design the architecture and deliver it.</p>
+          <ul>
+            <li><a href="../service-it-consulting.html">IT Consulting &amp; Digital Transformation</a></li>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

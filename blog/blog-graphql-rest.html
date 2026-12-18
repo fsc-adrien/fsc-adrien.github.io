@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "GraphQL vs REST APIs: Modern API Development - FSC Software Blog",
-    "description": "GraphQL vs REST compared: data fetching, over-fetching, round trips, caching and tooling, to help you choose the right API style for your app.",
-    "url": "https://fsc-software.com/blog/blog-graphql-rest.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "GraphQL vs REST APIs: Modern API Development - FSC Software Blog",
+  "description": "GraphQL vs REST compared: data fetching, over-fetching, round trips, caching and tooling, to help you choose the right API style for your app.",
+  "url": "https://fsc-software.com/blog/blog-graphql-rest.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-graphql-rest.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-graphql-rest.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "GraphQL vs REST APIs: Modern API Development",
+      "item": "https://fsc-software.com/blog/blog-graphql-rest.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -208,10 +236,19 @@
 <p>Coexistence: run REST + GraphQL simultaneously. REST clients continue working (backward compatible). GraphQL clients use new API (benefits immediately). Gradual migration: create GraphQL gateway wrapping REST services (no backend changes needed). Example: User REST endpoint → GraphQL schema type User wraps REST call. Transition: months-long migration (users adopt GraphQL at own pace). Deprecation: disable old REST endpoints after all clients migrate. Monitoring: observe which endpoints called (identify migration blockers). Benefits realized: mobile apps reduce data usage 50-80% (GraphQL vs REST). Desktop web: minimal difference (network bandwidth not bottleneck). Internal services: GraphQL reduces integration complexity (single query vs 3-5 REST calls). Long-term: GraphQL enables faster feature development (clients request new fields, backend adds to schema). Breaking changes: add new schema field (not breaking), remove field (breaking if clients use). Versioning still needed for major breaking changes (but less frequent than REST).</p>
 
 <h3>Practical Implementation Patterns</h3>
-<p>Authentication: JWT token in Authorization header (same as REST). Per-field authorization: check permissions in resolver (admin-only fields). Rate limiting: GraphQL-specific (query cost limit). Example: simple query 1 point, field with database call 10 points, nested query 20 points, limit 1000 points/minute per client. Batch requests: send multiple queries in single request (reduce round-trips). Subscriptions: WebSocket connection persists (client sends subscribe command, server sends updates when data changes). Example: subscription onUserCreated { id, name } triggers whenever new user created. Use case: real-time dashboards, collaborative editors, live notifications. Error handling: partial success (some fields fail, others succeed). Example: query { user { id, name, posts { error, data } } } (post fetch fails, but user data still returns). Debugging: GraphQL playground (interactive explorer) or Apollo DevTools. Query introspection: GET /graphql?__schema (clients discover schema, generate code).</p><div class="post-tags">
-          <a href="blogs.html">API</a>
-          <a href="blogs.html">GraphQL</a>
-        </div>
+<p>Authentication: JWT token in Authorization header (same as REST). Per-field authorization: check permissions in resolver (admin-only fields). Rate limiting: GraphQL-specific (query cost limit). Example: simple query 1 point, field with database call 10 points, nested query 20 points, limit 1000 points/minute per client. Batch requests: send multiple queries in single request (reduce round-trips). Subscriptions: WebSocket connection persists (client sends subscribe command, server sends updates when data changes). Example: subscription onUserCreated { id, name } triggers whenever new user created. Use case: real-time dashboards, collaborative editors, live notifications. Error handling: partial success (some fields fail, others succeed). Example: query { user { id, name, posts { error, data } } } (post fetch fails, but user data still returns). Debugging: GraphQL playground (interactive explorer) or Apollo DevTools. Query introspection: GET /graphql?__schema (clients discover schema, generate code).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Need engineers who already work with this stack? FSC Software provides dedicated development teams and staff augmentation from Hanoi, Vietnam, with working-hour overlap for US and European clients.</p>
+          <ul>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="../service-it-consulting.html">IT Consulting &amp; Digital Transformation</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

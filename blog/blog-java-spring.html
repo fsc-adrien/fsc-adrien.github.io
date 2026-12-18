@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Spring Boot: Enterprise Java Standard - FSC Software Blog",
-    "description": "Spring Boot for enterprise Java: auto-configuration, starters, data access, security and production practices for reliable backend services.",
-    "url": "https://fsc-software.com/blog/blog-java-spring.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Spring Boot: Enterprise Java Standard - FSC Software Blog",
+  "description": "Spring Boot for enterprise Java: auto-configuration, starters, data access, security and production practices for reliable backend services.",
+  "url": "https://fsc-software.com/blog/blog-java-spring.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-java-spring.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-java-spring.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Spring Boot: Enterprise Java Standard",
+      "item": "https://fsc-software.com/blog/blog-java-spring.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -211,10 +239,19 @@
 <p>Containerization: Docker. Dockerfile: FROM openjdk:17, COPY target/app.jar app.jar, CMD ["java", "-jar", "app.jar"]. Build: mvn clean package (create JAR), docker build -t myapp . (create image). Size: typical app ~300MB (Java runtime + dependencies). Kubernetes: deployment.yaml specifies replicas, liveness probe, readiness probe. Monitoring: Micrometer (metrics), Prometheus (scrapes metrics), Grafana (visualization). Health checks: /actuator/health endpoint (Kubernetes probe). Graceful shutdown: wait for in-flight requests to complete, then stop. Observability: structured logging (Logback configuration), distributed tracing (Sleuth + Zipkin), metrics (Prometheus). Log levels: INFO (normal), DEBUG (development), WARN (attention), ERROR (problems). Performance tuning: GC optimization (G1GC, ZGC), heap size sizing (-Xmx1024m), JVM flags for production. Profiling: JFR (Java Flight Recorder), JProfiler (identify bottlenecks). Deployment: Blue-green (two production environments), Canary (gradual rollout).</p>
 
 <h3>Testing and Best Practices</h3>
-<p>Testing frameworks: JUnit 5 (latest), TestNG (alternative). @Test annotation marks test. Assertions: assertEquals, assertTrue, assertThrows. Mocking: Mockito. mock(UserService.class) creates mock. when(userService.get(1)).thenReturn(new User()). Integration testing: @SpringBootTest (loads full context). @WebMvcTest (only controller layer). Performance: integration tests ~100ms, unit tests ~1ms. Code coverage: JaCoCo (target 70%+). Sonarqube: static code analysis (code smells, bugs, security issues). Design patterns: Singleton (beans), Factory (object creation), Strategy (interchangeable algorithms), Repository (data access). SOLID principles: code structured, testable, maintainable. Architecture: Hexagonal (ports and adapters), Clean Architecture (independent layers). Dependency injection: loose coupling (prefer interfaces over implementations). Configuration management: 12-factor app principles (config in environment, secrets in vault).</p><div class="post-tags">
-          <a href="blogs.html">Java</a>
-          <a href="blogs.html">Enterprise</a>
-        </div>
+<p>Testing frameworks: JUnit 5 (latest), TestNG (alternative). @Test annotation marks test. Assertions: assertEquals, assertTrue, assertThrows. Mocking: Mockito. mock(UserService.class) creates mock. when(userService.get(1)).thenReturn(new User()). Integration testing: @SpringBootTest (loads full context). @WebMvcTest (only controller layer). Performance: integration tests ~100ms, unit tests ~1ms. Code coverage: JaCoCo (target 70%+). Sonarqube: static code analysis (code smells, bugs, security issues). Design patterns: Singleton (beans), Factory (object creation), Strategy (interchangeable algorithms), Repository (data access). SOLID principles: code structured, testable, maintainable. Architecture: Hexagonal (ports and adapters), Clean Architecture (independent layers). Dependency injection: loose coupling (prefer interfaces over implementations). Configuration management: 12-factor app principles (config in environment, secrets in vault).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Need engineers who already work with this stack? FSC Software provides dedicated development teams and staff augmentation from Hanoi, Vietnam, with working-hour overlap for US and European clients.</p>
+          <ul>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="../solutions/fintech-software-development.html">FinTech Software Development</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

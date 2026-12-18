@@ -40,53 +40,165 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "FinTech Software Development",
-    "alternateName": "Financial Services IT Outsourcing",
-    "serviceType": "FinTech Software Development",
-    "description": "FSC Software builds enterprise-grade financial technology systems: real-time payment infrastructure, PCI-DSS Level 1 compliance, open banking APIs (PSD2/Open Banking UK), fraud detection ML models, core banking modernization, and regulatory reporting automation.",
-    "url": "https://fsc-software.com/solutions/fintech-software-development.html",
-    "provider": {
-      "@type": "ProfessionalService",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": "https://fsc-software.com/images/LOGO_FSC-01.png",
-      "telephone": "+84-969-005-169",
-      "email": "sales@fsc-software.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "12th Floor, 111 Y Lan Street, Phu Thi Ward",
-        "addressLocality": "Ha Noi City",
-        "addressRegion": "Ha Noi",
-        "addressCountry": "VN"
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "FinTech Software Development",
+  "alternateName": "Financial Services IT Outsourcing",
+  "serviceType": "FinTech Software Development",
+  "description": "FSC Software builds enterprise-grade financial technology systems: real-time payment infrastructure, PCI-DSS Level 1 compliance, open banking APIs (PSD2/Open Banking UK), fraud detection ML models, core banking modernization, and regulatory reporting automation.",
+  "url": "https://fsc-software.com/solutions/fintech-software-development.html",
+  "provider": {
+    "@type": "ProfessionalService",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": "https://fsc-software.com/images/LOGO_FSC-01.png",
+    "telephone": "+84-969-005-169",
+    "email": "sales@fsc-software.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12th Floor, 111 Y Lan Street, Phu Thi Ward",
+      "addressLocality": "Ha Noi City",
+      "addressRegion": "Ha Noi",
+      "addressCountry": "VN"
+    },
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    },
+    {
+      "@type": "Country",
+      "name": "United Kingdom"
+    },
+    {
+      "@type": "Country",
+      "name": "Australia"
+    },
+    {
+      "@type": "Country",
+      "name": "Germany"
+    },
+    {
+      "@type": "Country",
+      "name": "Singapore"
+    }
+  ],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Financial Services Companies, Banks, FinTech Startups, Payment Processors"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "FinTech Engineering Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Real-Time Payment Infrastructure"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "PCI-DSS Level 1 Compliance Engineering"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Open Banking API Development (PSD2, CDR)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fraud Detection & ML Risk Scoring"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Core Banking Modernization"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Regulatory Reporting Automation (SOX, MiFID II, FINRA)"
+        }
+      }
+    ]
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FinTech Software Development",
+      "item": "https://fsc-software.com/solutions/fintech-software-development.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which financial regulations and standards does FSC Software build for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our FinTech engineering covers PCI-DSS Level 1, SOC2, MiFID II, FINRA and SOX requirements, and open banking standards including PSD2, Open Banking UK and Australia's Consumer Data Right."
       }
     },
-    "areaServed": [
-      {"@type": "Country", "name": "United States"},
-      {"@type": "Country", "name": "United Kingdom"},
-      {"@type": "Country", "name": "Australia"},
-      {"@type": "Country", "name": "Germany"},
-      {"@type": "Country", "name": "Singapore"}
-    ],
-    "audience": {
-      "@type": "BusinessAudience",
-      "audienceType": "Financial Services Companies, Banks, FinTech Startups, Payment Processors"
+    {
+      "@type": "Question",
+      "name": "Can you modernize a legacy core banking system without downtime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We use the strangler-fig pattern: legacy systems such as Temenos, Finacle or FIS are wrapped with APIs while functionality is extracted into microservices step by step, keeping transactions running. Full modernization typically takes 12–24 months."
+      }
     },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "FinTech Engineering Services",
-      "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Real-Time Payment Infrastructure"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "PCI-DSS Level 1 Compliance Engineering"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Open Banking API Development (PSD2, CDR)"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fraud Detection & ML Risk Scoring"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Core Banking Modernization"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Regulatory Reporting Automation (SOX, MiFID II, FINRA)"}}
-      ]
+    {
+      "@type": "Question",
+      "name": "What engagement models are available for financial institutions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Dedicated FinTech Squad of 5–12 engineers on a monthly retainer, staff augmentation for specialized roles such as payment architects and ML fraud engineers, and fixed-price compliance projects such as PCI-DSS gap remediation. Reference calls are available under NDA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What technology stack do you use for FinTech systems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Java (Spring Boot, Micronaut), Go and Python; Apache Kafka and RabbitMQ; PostgreSQL, Redis and Cassandra; Kubernetes on EKS or AKS with Terraform; and HashiCorp Vault and AWS KMS for secrets and encryption."
+      }
     }
-  }
+  ]
+}
   </script>
 </head>
 
@@ -208,6 +320,27 @@
 
           <h3>Engagement Models for Financial Services</h3>
           <p>We offer flexible structures matched to financial institutions' procurement requirements: Dedicated FinTech Squad (5–12 engineers, monthly retainer, NDA and SOC2-aligned data handling), Staff Augmentation for specialized roles (payment architects, compliance engineers, ML fraud engineers), and Fixed-Price compliance projects (PCI-DSS gap remediation, open banking API delivery). Reference calls with existing financial services clients available upon request under NDA.</p>
+
+<!-- FAQ -->
+<section class="page-faq" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h3>Which financial regulations and standards does FSC Software build for?</h3>
+    <p>Our FinTech engineering covers PCI-DSS Level 1, SOC2, MiFID II, FINRA and SOX requirements, and open banking standards including PSD2, Open Banking UK and Australia's Consumer Data Right.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Can you modernize a legacy core banking system without downtime?</h3>
+    <p>Yes. We use the strangler-fig pattern: legacy systems such as Temenos, Finacle or FIS are wrapped with APIs while functionality is extracted into microservices step by step, keeping transactions running. Full modernization typically takes 12–24 months.</p>
+  </div>
+  <div class="faq-item">
+    <h3>What engagement models are available for financial institutions?</h3>
+    <p>A Dedicated FinTech Squad of 5–12 engineers on a monthly retainer, staff augmentation for specialized roles such as payment architects and ML fraud engineers, and fixed-price compliance projects such as PCI-DSS gap remediation. Reference calls are available under NDA.</p>
+  </div>
+  <div class="faq-item">
+    <h3>What technology stack do you use for FinTech systems?</h3>
+    <p>Java (Spring Boot, Micronaut), Go and Python; Apache Kafka and RabbitMQ; PostgreSQL, Redis and Cassandra; Kubernetes on EKS or AKS with Terraform; and HashiCorp Vault and AWS KMS for secrets and encryption.</p>
+  </div>
+</section>
 
           <div class="post-tags">
             <a href="../service-software-development.html">Software Development</a>

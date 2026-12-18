@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Vue.js 3 Composition API: Modern Frontend Development - FSC Software Blog",
-    "description": "Vue 3 Composition API vs Options API: composables, reactivity and organizing component logic for maintainable, reusable frontend code.",
-    "url": "https://fsc-software.com/blog/blog-vue-composition.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vue.js 3 Composition API: Modern Frontend Development - FSC Software Blog",
+  "description": "Vue 3 Composition API vs Options API: composables, reactivity and organizing component logic for maintainable, reusable frontend code.",
+  "url": "https://fsc-software.com/blog/blog-vue-composition.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-vue-composition.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-vue-composition.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Vue.js 3 Composition API: Modern Frontend Development",
+      "item": "https://fsc-software.com/blog/blog-vue-composition.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -205,10 +233,19 @@
 <p>Composition API benefits: functions export individually, tree-shaking removes unused composables. Options API (Vue 2): monolithic components, dead code elimination harder. Vue 3 core (33KB gzipped) vs Vue 2 (34KB) similar, but with Composition API unused features drop from bundle. Plugins auto-install features only when used: @vueuse/core composables (~100KB total), but importing only useMouse/useFetch adds <5KB to bundle. TypeScript support: full type inference in templates (Vue 3.3+), template type-checking catches errors before runtime. Production: ref/reactive/computed create minimal runtime overhead (Proxy interception <1% CPU).</p>
 
 <h3>State Management and Context API</h3>
-<p>Composition API enables prop drilling avoidance via provide/inject. provide('theme', ref('dark')), inject('theme') in nested components. Pinia store (Vue 3 replacement for Vuex): defineStore('counter', { state: () => ({ count: 0 }), getters: { doubled: (state) => state.count * 2 }, actions: { increment() { this.count++ } } }). useStore() in components accesses state (reactive), getters (computed), actions. DevTools: Vue DevTools extension shows component tree, reactive state, events, performance timeline (component render time microseconds). Performance optimization: markRaw(object) prevents reactivity wrapping (immutable objects), shallowRef/shallowReactive for deep nesting performance.</p><div class="post-tags">
-          <a href="blogs.html">Vue.js</a>
-          <a href="blogs.html">Frontend</a>
-        </div>
+<p>Composition API enables prop drilling avoidance via provide/inject. provide('theme', ref('dark')), inject('theme') in nested components. Pinia store (Vue 3 replacement for Vuex): defineStore('counter', { state: () => ({ count: 0 }), getters: { doubled: (state) => state.count * 2 }, actions: { increment() { this.count++ } } }). useStore() in components accesses state (reactive), getters (computed), actions. DevTools: Vue DevTools extension shows component tree, reactive state, events, performance timeline (component render time microseconds). Performance optimization: markRaw(object) prevents reactivity wrapping (immutable objects), shallowRef/shallowReactive for deep nesting performance.</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Need engineers who already work with this stack? FSC Software provides dedicated development teams and staff augmentation from Hanoi, Vietnam, with working-hour overlap for US and European clients.</p>
+          <ul>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="../service-ecommerce-solutions.html">E-commerce Solutions</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

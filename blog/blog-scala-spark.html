@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Apache Spark: Big Data Processing - FSC Software Blog",
-    "description": "Apache Spark for big data processing: RDDs, DataFrames, lazy evaluation and cluster execution for fast, large-scale analytics pipelines.",
-    "url": "https://fsc-software.com/blog/blog-scala-spark.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Apache Spark: Big Data Processing - FSC Software Blog",
+  "description": "Apache Spark for big data processing: RDDs, DataFrames, lazy evaluation and cluster execution for fast, large-scale analytics pipelines.",
+  "url": "https://fsc-software.com/blog/blog-scala-spark.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-scala-spark.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-scala-spark.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Apache Spark: Big Data Processing",
+      "item": "https://fsc-software.com/blog/blog-scala-spark.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -208,10 +236,19 @@
 <p>Partitioning: num_partitions ~ 2-4 × CPU cores. Example: 16-core cluster → 64 partitions. Too few: underutilization (some cores idle). Too many: overhead (small batches, communication cost). Shuffle optimization: minimize data movement. Example: avoid groupByKey (shuffles all data), use reduceByKey (pre-aggregate per partition first). Serialization: Kryo serialization faster than Java (default). spark.serializer = org.apache.spark.serializer.KryoSerializer. Memory tuning: executor.memory (per-executor heap), driver.memory (driver process). Garbage collection: G1GC recommended (low pause times). Monitoring: Spark UI (http://localhost:4040) shows job progress, executor metrics. Bottleneck detection: long stages indicate data skew or slow operations. Caching strategy: cache intermediate RDDs to avoid recomputation. Broadcast variables: for large lookup tables (joins). Example: broadcast(small_df) sends to all nodes (~few hundred MB typical). Columnar compression: Parquet format (50%+ compression vs CSV). Storage level: MEMORY_ONLY (fast, limited), MEMORY_DISK (spills to disk), DISK_ONLY (slow but unlimited).</p>
 
 <h3>Deployment and Operations</h3>
-<p>Cluster managers: YARN (Hadoop), Kubernetes, Mesos, Standalone. Mode: local (development, single machine), cluster (production). Deployment: spark-submit --master yarn script.py. Driver: driver node coordinates job. Executors: worker processes execute tasks. Example: driver sends task to 4 executors, each processes partition. Application logs: driver logs, executor logs (helpful debugging). Monitoring: Prometheus metrics integration. Metrics: CPU, memory, disk I/O. Alerting: trigger on high memory usage, job failures. Testing: unit tests (Scala/Python), integration tests (local Spark cluster). CI/CD: build JAR, submit to cluster, validate results. Data pipeline: schedule with Airflow, Kubernetes CronJob. Example: daily batch job reads data, trains model, predictions saved. Disaster recovery: checkpoints (enable resumption from failure). Cost optimization: use spot instances (cheaper, preemptible). Scaling: horizontal (add nodes), vertical (larger machines). Guidelines: aim for 80-90% cluster utilization (rest reserved).</p><div class="post-tags">
-          <a href="blogs.html">Big Data</a>
-          <a href="blogs.html">Scala</a>
-        </div>
+<p>Cluster managers: YARN (Hadoop), Kubernetes, Mesos, Standalone. Mode: local (development, single machine), cluster (production). Deployment: spark-submit --master yarn script.py. Driver: driver node coordinates job. Executors: worker processes execute tasks. Example: driver sends task to 4 executors, each processes partition. Application logs: driver logs, executor logs (helpful debugging). Monitoring: Prometheus metrics integration. Metrics: CPU, memory, disk I/O. Alerting: trigger on high memory usage, job failures. Testing: unit tests (Scala/Python), integration tests (local Spark cluster). CI/CD: build JAR, submit to cluster, validate results. Data pipeline: schedule with Airflow, Kubernetes CronJob. Example: daily batch job reads data, trains model, predictions saved. Disaster recovery: checkpoints (enable resumption from failure). Cost optimization: use spot instances (cheaper, preemptible). Scaling: horizontal (add nodes), vertical (larger machines). Guidelines: aim for 80-90% cluster utilization (rest reserved).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Planning a cloud, DevOps, data or AI initiative? FSC Software's consultants and engineering teams help enterprises design the architecture and deliver it.</p>
+          <ul>
+            <li><a href="../service-it-consulting.html">IT Consulting &amp; Digital Transformation</a></li>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "C# and .NET Core: Enterprise Development - FSC Software Blog",
-    "description": "C# and .NET Core for enterprise development: modern language features, null safety, async programming and building scalable business applications.",
-    "url": "https://fsc-software.com/blog/blog-csharp-dotnet.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "C# and .NET Core: Enterprise Development - FSC Software Blog",
+  "description": "C# and .NET Core for enterprise development: modern language features, null safety, async programming and building scalable business applications.",
+  "url": "https://fsc-software.com/blog/blog-csharp-dotnet.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-csharp-dotnet.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-csharp-dotnet.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "C# and .NET Core: Enterprise Development",
+      "item": "https://fsc-software.com/blog/blog-csharp-dotnet.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -208,10 +236,18 @@
 <p>Azure SDK: client libraries for Azure services. Azure Storage: BlobClient uploads/downloads files. TableClient stores structured data (NoSQL). Queue: ServiceBusClient for message queues. Cosmos DB: globally distributed database. Querying: container.GetItemQueryIterator<T>("SELECT * FROM c") (SQL-like syntax). Scaling: automatic partitioning (horizontal scaling). Azure Functions: serverless. [FunctionName("ProcessFile")] runs on trigger (blob, queue, HTTP). Language: C#, supports async/await naturally. Azure Kubernetes Service: orchestrates containerized .NET apps. Application Insights: monitoring and diagnostics. Auto-tracks requests, exceptions, performance metrics. Custom events: telemetryClient.TrackEvent("UserLogin", properties). Alerts: trigger on error rate, latency thresholds. DevOps: Azure Pipelines (CI/CD). YAML pipeline automates build → test → deploy.</p>
 
 <h3>Performance Optimization and Best Practices</h3>
-<p>Memory pooling: ArrayPool<byte>.Shared.Rent (reuse arrays, reduce GC pressure). Span<T>: zero-allocation slices. Stackalloc: allocate on stack (very fast). Example: Span<int> buffer = stackalloc int[256]; (no heap allocation). Struct vs class: value types (struct) faster for small objects (no heap allocation), but copied on assignment. Use struct for small (<100 bytes), immutable data (points, colors). Inlining hints: [MethodImpl(MethodImplOptions.AggressiveInlining)] for hot methods. SIMD: System.Numerics.Vectors (vector operations for ML). Async patterns: avoid blocking (Task.Result causes deadlock in some contexts). Correct: await task. StringInterpolation: $"{name}" (more efficient than string.Format). Caching: IMemoryCache (in-process), StackExchange.Redis (distributed). Compression: GzipStream reduces response size (30-80%). Security: HTTPS enforced, HTTPS redirect middleware, HSTS headers, CORS policy configured.</p><div class="post-tags">
-          <a href="blogs.html">C#</a>
-          <a href="blogs.html">Enterprise</a>
-        </div>
+<p>Memory pooling: ArrayPool<byte>.Shared.Rent (reuse arrays, reduce GC pressure). Span<T>: zero-allocation slices. Stackalloc: allocate on stack (very fast). Example: Span<int> buffer = stackalloc int[256]; (no heap allocation). Struct vs class: value types (struct) faster for small objects (no heap allocation), but copied on assignment. Use struct for small (<100 bytes), immutable data (points, colors). Inlining hints: [MethodImpl(MethodImplOptions.AggressiveInlining)] for hot methods. SIMD: System.Numerics.Vectors (vector operations for ML). Async patterns: avoid blocking (Task.Result causes deadlock in some contexts). Correct: await task. StringInterpolation: $"{name}" (more efficient than string.Format). Caching: IMemoryCache (in-process), StackExchange.Redis (distributed). Compression: GzipStream reduces response size (30-80%). Security: HTTPS enforced, HTTPS redirect middleware, HSTS headers, CORS policy configured.</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Need engineers who already work with this stack? FSC Software provides dedicated development teams and staff augmentation from Hanoi, Vietnam, with working-hour overlap for US and European clients.</p>
+          <ul>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

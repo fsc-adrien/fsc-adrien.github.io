@@ -7,6 +7,7 @@ This is a marketing website, not a transactional application, so "business logic
 From [faq.html](../../faq.html):
 
 - **Pricing**: individual developers quoted from $25/hour; dedicated teams (5–10 engineers) $15,000–$50,000/month; fixed-price projects quoted after a free technical assessment. Claimed savings vs. US/UK/AU local hiring: 40–60%.
+- **Company size/locations are inconsistent**: FAQ says Hanoi teams with a 200+ engineer pool; `service-software-development.html` says 300+ developers across India, Vietnam and Romania — see [13-known-issues-and-tech-debt.md](13-known-issues-and-tech-debt.md) item 19.
 - **Team sizing**: from a single specialist up to 10–30 engineer squads; a "typical mid-size engagement" is described as 1 Tech Lead + 3–5 senior devs + 1–2 QA + part-time PM.
 - **Engagement models** (three, explicitly named): Dedicated Team (monthly retainer, full team extension), Staff Augmentation (time-and-materials, individual specialists), Fixed-Price Project (scoped deliverables, fixed cost). Stated typical client path: start with Staff Augmentation → graduate to Dedicated Team.
 - **Quality process claims**: mandatory PR review, ≥80% unit test coverage requirement on "critical paths", CI blocking merges on failing tests, bi-weekly external code audits for enterprise clients, OWASP guideline adherence, dependency vulnerability scanning, milestone architecture reviews.

@@ -2688,6 +2688,61 @@ body.open .sandwich-menu {
   color: #fff;
 }
 
+/* RELATED SERVICES (end-of-post CTA linking to service pages) */
+.post-single .post-related-services {
+  width: 100%;
+  display: block;
+  margin-top: 40px;
+  padding: 30px;
+  background: #f5f6f8;
+  border-left: 4px solid #fdbf43;
+  border-radius: 4px;
+}
+
+.post-single .post-related-services h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  color: #2f4f4f;
+}
+
+.post-single .post-related-services p {
+  margin-bottom: 15px;
+}
+
+.post-single .post-related-services ul {
+  margin: 0 0 20px;
+  padding-left: 20px;
+}
+
+.post-single .post-related-services ul li {
+  margin-bottom: 6px;
+}
+
+.post-single .post-related-services ul li a {
+  color: #2f4f4f;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.post-single .post-related-services ul li a:hover {
+  color: #fdbf43;
+}
+
+.post-single .post-related-services .related-cta {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #fdbf43;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.post-single .post-related-services .related-cta:hover {
+  background: #2f4f4f;
+  color: #fff;
+}
+
 .blog .sidebar {
   width: 100%;
   max-width: 340px;
@@ -4223,4 +4278,29 @@ body.open .sandwich-menu {
 }
 body.open .sandwich-menu .overlay{
   display: block;
+}
+/* PAGE FAQ (visible Q&A on service and solution pages, mirrored in FAQPage JSON-LD) */
+.page-faq {
+  width: 100%;
+  margin: 50px 0 10px;
+  padding-top: 40px;
+  border-top: 1px solid #eaebee;
+}
+
+.page-faq h2 {
+  margin-bottom: 25px;
+}
+
+.page-faq .faq-item {
+  margin-bottom: 25px;
+}
+
+.page-faq .faq-item h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+  color: #2f4f4f;
+}
+
+.page-faq .faq-item p {
+  margin: 0;
 }

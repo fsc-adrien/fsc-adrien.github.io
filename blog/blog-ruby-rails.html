@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Ruby on Rails: Rapid Development Framework - FSC Software Blog",
-    "description": "Ruby on Rails for rapid development: convention over configuration, generators, Active Record and why Rails still ships web products fast.",
-    "url": "https://fsc-software.com/blog/blog-ruby-rails.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Ruby on Rails: Rapid Development Framework - FSC Software Blog",
+  "description": "Ruby on Rails for rapid development: convention over configuration, generators, Active Record and why Rails still ships web products fast.",
+  "url": "https://fsc-software.com/blog/blog-ruby-rails.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-ruby-rails.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-ruby-rails.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ruby on Rails: Rapid Development Framework",
+      "item": "https://fsc-software.com/blog/blog-ruby-rails.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -208,10 +236,18 @@
 <p>Gems: Ruby packages (equivalent to npm packages). Gemfile: lists dependencies. group :development do; gem 'pry' (debugging in development). group :test do; gem 'rspec-rails' (testing). Bundler: manages dependencies (bundle install). Rails gems: devise (auth), pundit (authorization), active_storage (file uploads), action_mailer (email), action_cable (WebSocket), paperclip (image processing). Popular gems: rails-api (legacy name for api mode), kaminari (pagination), elasticsearch-ruby (full-text search), sidekiq (background jobs). Concerns: gem quality (vet before use), security (known vulnerabilities). Ruby ecosystem: large, mature, thousands of gems. Version management: ruby-version file specifies Ruby version (rbenv, rvm manage versions).</p>
 
 <h3>Deployment and Maintenance</h3>
-<p>Capistrano: automated deployment. cap production deploy (upload code, restart server, zero-downtime). Releases: /releases/{{ timestamp }} structure (easy rollback). Database migrations: auto-run during deploy (or manual if careful). Monitoring: New Relic, DataDog track performance. Application errors: Sentry integration (exception tracking). Logs: /log/production.log (search for errors). Database backup: pg_dump (PostgreSQL backup). Docker: containerized Rails. Dockerfile: FROM ruby:3.2, COPY Gemfile, RUN bundle install, CMD ["rails", "server"]. Kubernetes: deploy Rails pods (load balancer routes traffic). Horizontal scaling: multiple Puma processes handle load. Cloud platforms: Heroku (PaaS for Rails), AWS (EC2/RDS), DigitalOcean (Droplets). Upgrade path: Rails 6 → 7 (gradually deprecate features). Dependencies: keep gems updated (security patches). Long-term maintenance: avoid dependency bloat (remove unused gems).</p><div class="post-tags">
-          <a href="blogs.html">Ruby</a>
-          <a href="blogs.html">Rails</a>
-        </div>
+<p>Capistrano: automated deployment. cap production deploy (upload code, restart server, zero-downtime). Releases: /releases/{{ timestamp }} structure (easy rollback). Database migrations: auto-run during deploy (or manual if careful). Monitoring: New Relic, DataDog track performance. Application errors: Sentry integration (exception tracking). Logs: /log/production.log (search for errors). Database backup: pg_dump (PostgreSQL backup). Docker: containerized Rails. Dockerfile: FROM ruby:3.2, COPY Gemfile, RUN bundle install, CMD ["rails", "server"]. Kubernetes: deploy Rails pods (load balancer routes traffic). Horizontal scaling: multiple Puma processes handle load. Cloud platforms: Heroku (PaaS for Rails), AWS (EC2/RDS), DigitalOcean (Droplets). Upgrade path: Rails 6 → 7 (gradually deprecate features). Dependencies: keep gems updated (security patches). Long-term maintenance: avoid dependency bloat (remove unused gems).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Need engineers who already work with this stack? FSC Software provides dedicated development teams and staff augmentation from Hanoi, Vietnam, with working-hour overlap for US and European clients.</p>
+          <ul>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

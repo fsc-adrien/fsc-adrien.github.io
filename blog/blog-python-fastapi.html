@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "FastAPI: Modern Python Web Development - FSC Software Blog",
-    "description": "FastAPI for modern Python APIs: async request handling, type hints, automatic validation and interactive docs, and how it compares with Flask.",
-    "url": "https://fsc-software.com/blog/blog-python-fastapi.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "FastAPI: Modern Python Web Development - FSC Software Blog",
+  "description": "FastAPI for modern Python APIs: async request handling, type hints, automatic validation and interactive docs, and how it compares with Flask.",
+  "url": "https://fsc-software.com/blog/blog-python-fastapi.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-python-fastapi.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-python-fastapi.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "FastAPI: Modern Python Web Development",
+      "item": "https://fsc-software.com/blog/blog-python-fastapi.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -208,10 +236,18 @@
 <p>Testing: TestClient wraps FastAPI app. Example: from fastapi.testclient import TestClient, client = TestClient(app), response = client.get("/items/1"), assert response.status_code == 200. Test structure: @pytest.fixture, async def test_get_item(): response = client.get("/items/1"); assert response.json() == {"name": "Item 1", "price": 9.99}. Mocking: monkeypatch replaces dependencies. @pytest.fixture, def mock_db(monkeypatch): monkeypatch.setattr(app.dependency_overrides[get_db], mock_db_func). Code coverage: pytest --cov=app (target 80%+ coverage). Deployment: Gunicorn + Uvicorn. gunicorn -w 4 -k uvicorn.workers.UvicornWorker main:app (4 workers). Docker: FROM python:3.11, COPY requirements.txt ., RUN pip install -r requirements.txt, COPY . ., CMD ["uvicorn", "main:app", "--host", "0.0.0.0"]. Kubernetes: deployment.yaml defines pod replicas (auto-scale based on CPU/memory). Cloud platforms: AWS EC2, Google Cloud Run, Heroku support FastAPI (zero-config deployment on some).</p>
 
 <h3>Performance Optimization and Monitoring</h3>
-<p>Profiling: profile endpoint execution time. from pyinstrument import Profiler, prof = Profiler(), prof.start(), function_call(), prof.stop(), print(prof.output_text()). Identifies bottlenecks (database queries, CPU-heavy operations). Caching: from functools import lru_cache, @lru_cache (memoize function results). Redis cache: from aioredis import Redis, value = await redis.get(key) (check cache before database). Cache invalidation: delete key after database update. Rate limiting: from slowapi import Limiter, @limiter.limit("5/minute") (5 requests per minute per IP). Metrics: Prometheus exports metrics (/metrics). from prometheus_client import Counter, counter = Counter('requests', 'Total requests'), counter.inc() (increment on each request). Example metrics: request count, latency histogram (50th/95th/99th percentiles), error rate. Alerting: Prometheus alert rules trigger on metrics (error_rate > 5% → alert). Health checks: GET /health returns 200 if service healthy (Kubernetes uses for liveness probes). Structured logging: import structlog, log.msg("request", method="GET", path="/items", status=200, duration_ms=45) (JSON format, easy parsing).</p><div class="post-tags">
-          <a href="blogs.html">Python</a>
-          <a href="blogs.html">Backend</a>
-        </div>
+<p>Profiling: profile endpoint execution time. from pyinstrument import Profiler, prof = Profiler(), prof.start(), function_call(), prof.stop(), print(prof.output_text()). Identifies bottlenecks (database queries, CPU-heavy operations). Caching: from functools import lru_cache, @lru_cache (memoize function results). Redis cache: from aioredis import Redis, value = await redis.get(key) (check cache before database). Cache invalidation: delete key after database update. Rate limiting: from slowapi import Limiter, @limiter.limit("5/minute") (5 requests per minute per IP). Metrics: Prometheus exports metrics (/metrics). from prometheus_client import Counter, counter = Counter('requests', 'Total requests'), counter.inc() (increment on each request). Example metrics: request count, latency histogram (50th/95th/99th percentiles), error rate. Alerting: Prometheus alert rules trigger on metrics (error_rate > 5% → alert). Health checks: GET /health returns 200 if service healthy (Kubernetes uses for liveness probes). Structured logging: import structlog, log.msg("request", method="GET", path="/items", status=200, duration_ms=45) (JSON format, easy parsing).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Need engineers who already work with this stack? FSC Software provides dedicated development teams and staff augmentation from Hanoi, Vietnam, with working-hour overlap for US and European clients.</p>
+          <ul>
+            <li><a href="../service-software-development.html">Software Development Outsourcing</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">

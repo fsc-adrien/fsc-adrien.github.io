@@ -46,39 +46,67 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Sustainability in Technology: Green Computing and Practices - FSC Software Blog",
-    "description": "Green computing in practice: data center energy use, PUE, efficient cloud architecture and software practices that cut emissions and costs.",
-    "url": "https://fsc-software.com/blog/blog-green-computing.html",
-    "datePublished": "2024-01-01",
-    "dateModified": "2024-01-01",
-    "author": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "FSC Software",
-      "url": "https://fsc-software.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
-      }
-    },
-    "image": {
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Sustainability in Technology: Green Computing and Practices - FSC Software Blog",
+  "description": "Green computing in practice: data center energy use, PUE, efficient cloud architecture and software practices that cut emissions and costs.",
+  "url": "https://fsc-software.com/blog/blog-green-computing.html",
+  "datePublished": "2026-04-09",
+  "dateModified": "2026-05-27",
+  "author": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FSC Software",
+    "url": "https://fsc-software.com",
+    "logo": {
       "@type": "ImageObject",
-      "url": "https://fsc-software.com/ico/preview.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://fsc-software.com/images/LOGO_FSC-01.png"
     },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://fsc-software.com/blog/blog-green-computing.html"
-    }
+    "@id": "https://fsc-software.com/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fsc-software.com/ico/preview.png",
+    "width": 1200,
+    "height": 630
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fsc-software.com/blog/blog-green-computing.html"
   }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fsc-software.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fsc-software.com/blog/blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Sustainability in Technology: Green Computing and Practices",
+      "item": "https://fsc-software.com/blog/blog-green-computing.html"
+    }
+  ]
+}
   </script>
 </head>
 
@@ -180,7 +208,7 @@
 
         <!-- POST METADATA -->
         <div class="post-meta">
-          <span class="post-date"><i class="fa fa-calendar"></i> January 1, 2024</span>
+          <span class="post-date"><i class="fa fa-calendar"></i> April 9, 2026</span>
           <span class="post-author"><i class="fa fa-user"></i> FSC Software Team</span>
           <span class="post-category"><i class="fa fa-tag"></i> Technology</span>
         </div>
@@ -208,10 +236,18 @@
 <p>Energy-aware development: profile applications (identify energy-intensive operations). Tools: RAPL (Running Average Power Limit) on Intel CPUs, power profilers. Testing: energy consumption metrics included (not just performance). Example: new feature uses 5W vs 1W previously, consider optimization. Framework choice: lightweight frameworks (~5MB vs ~200MB) reduce disk I/O energy. Dependency bloat: audit dependencies, remove unused (smaller download, less code). Build optimization: incremental builds (rebuild only changed files). Example: full build 5 minutes, incremental 10 seconds (50x faster, proportional energy reduction). Version control: compress repository (checkout faster, less data transfer). CI/CD efficiency: only run tests when needed (expensive operation). Artifact caching: reuse compiled binaries (avoid recompilation). Carbon-aware computing: schedule batch jobs during renewable energy peaks. Example: run heavy computations when wind generation high. API design: minimize data transfer. GraphQL (query only needed fields) vs REST (fixed response). Example: user requests name + email only, REST returns 50 fields (10x more data).</p>
 
 <h3>Organizational Strategy and Sustainability Metrics</h3>
-<p>Sustainability goals: carbon neutral (2030), net-zero (2050). Scope 1 emissions: direct (company-owned equipment). Scope 2 emissions: indirect (purchased electricity). Scope 3 emissions: supply chain (outsourced, largest footprint). Measurement: ISO 14064 standards (carbon accounting). Carbon tracking: software measures per-application energy use. Targets: reduce 50% carbon by 2030 (vs 2020 baseline). Investment: renewable energy (long-term), efficiency (quick wins). ROI: energy-efficient investments pay back in 2-5 years (electricity cost reduction). Green certifications: B Corp, Carbon Trust, ScienceBasedTargets. Transparency: report carbon footprint publicly (stakeholder pressure for accountability). Employee engagement: hackathons for sustainability ideas. Example: contest to reduce application energy use (engagement + results). Partnerships: collaborate with vendors on green goals. Example: request electricity source from cloud provider (renewable preference). Supply chain: choose energy-efficient components (negotiate with manufacturers). Awareness: educate developers on energy efficiency (not always taught). Education: carbon footprint of computing taught in CS programs (future generation consideration). Challenges: balancing performance and energy (tradeoff decisions). Example: caching reduces latency but increases memory (energy tradeoff). Future: green computing mainstream (business case + environmental responsibility).</p><div class="post-tags">
-          <a href="blogs.html">Sustainability</a>
-          <a href="blogs.html">Green Tech</a>
-        </div>
+<p>Sustainability goals: carbon neutral (2030), net-zero (2050). Scope 1 emissions: direct (company-owned equipment). Scope 2 emissions: indirect (purchased electricity). Scope 3 emissions: supply chain (outsourced, largest footprint). Measurement: ISO 14064 standards (carbon accounting). Carbon tracking: software measures per-application energy use. Targets: reduce 50% carbon by 2030 (vs 2020 baseline). Investment: renewable energy (long-term), efficiency (quick wins). ROI: energy-efficient investments pay back in 2-5 years (electricity cost reduction). Green certifications: B Corp, Carbon Trust, ScienceBasedTargets. Transparency: report carbon footprint publicly (stakeholder pressure for accountability). Employee engagement: hackathons for sustainability ideas. Example: contest to reduce application energy use (engagement + results). Partnerships: collaborate with vendors on green goals. Example: request electricity source from cloud provider (renewable preference). Supply chain: choose energy-efficient components (negotiate with manufacturers). Awareness: educate developers on energy efficiency (not always taught). Education: carbon footprint of computing taught in CS programs (future generation consideration). Challenges: balancing performance and energy (tradeoff decisions). Example: caching reduces latency but increases memory (energy tradeoff). Future: green computing mainstream (business case + environmental responsibility).</p>
+
+        <!-- RELATED SERVICES -->
+        <aside class="post-related-services">
+          <h3>How FSC Software can help</h3>
+          <p>Planning a cloud, DevOps, data or AI initiative? FSC Software's consultants and engineering teams help enterprises design the architecture and deliver it.</p>
+          <ul>
+            <li><a href="../service-it-consulting.html">IT Consulting &amp; Digital Transformation</a></li>
+            <li><a href="blog-software-outsourcing-vietnam.html">Guide: software outsourcing to Vietnam</a></li>
+          </ul>
+          <a href="../contact.html" class="related-cta">Talk to our team</a>
+        </aside>
 
         <!-- POST TAGS -->
         <div class="post-tags">
