@@ -162,9 +162,9 @@ window.WEDDING = {
   },
 
   music: {
-    // MP3, 128 kbps, about 4:17. iPhones ignore `volume` and play at the phone's own level,
+    // MP3, 128 kbps, about 4:30. iPhones ignore `volume` and play at the phone's own level,
     // so if it sounds too loud there, the file itself must be made quieter.
-    src: "assets/music/background-music.mp3",
+    src: "assets/music/dandelions.mp3", // was background-music.mp3 (kept in assets/music)
     volume: 0.4,
     autoplayOnOpen: true, // starts when the guest taps "Mở thiệp"
   },
