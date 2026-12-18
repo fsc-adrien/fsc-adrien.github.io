@@ -62,7 +62,7 @@ There is no npm/gulp task that compiles `scss/style.scss` → `css/style.css` in
 
 ## Production build process
 
-**There is none.** The deployed artifact is the repository's working tree itself (or, for the Jekyll workflow, the working tree passed through Jekyll's default processing — see [12-deployment.md](12-deployment.md)). There is no compile/minify/bundle step between committing a change and it going live other than whichever GitHub Actions workflow runs on push to `main`.
+**There is no compile/minify/bundle step.** The deployed artifact is a filtered copy of the repository (internal docs, scripts, templates, SCSS, PHP and dotfiles excluded) produced by `rsync` in [static.yml](../../.github/workflows/static.yml) — see [12-deployment.md](12-deployment.md).
 
 ## Preview before deploying
 

@@ -32,7 +32,7 @@ python3 -m http.server 8000   # local preview, no build step needed
 - **GitHub Pages hosting**: no PHP, no `.htaccess` effect, no server-side anything. Don't add backend-dependent features without first confirming a hosting change.
 - **Contact form is currently non-functional** (wrong AJAX path + PHP unsupported on GitHub Pages) — don't assume it works; see [07-api-and-integrations.md](docs/project-profile/07-api-and-integrations.md) before touching it.
 - **`scss/style.scss` is not compiled by anything in this repo.** Editing it has no effect on the live site. Edit `css/style.css` directly unless you're also setting up and running an external Sass compile step.
-- **Two GitHub Actions workflows both deploy to GitHub Pages on every push to `main`** ([.github/workflows/](.github/workflows/)) — be aware before touching either; see [12-deployment.md](docs/project-profile/12-deployment.md).
+- **One GitHub Actions workflow ([static.yml](.github/workflows/static.yml)) deploys to GitHub Pages on every push to `main`, publishing an `rsync`-filtered copy of the repo.** Any new non-public file/folder at the root (docs, scripts, configs) must be added to its exclude list or it goes live; see [12-deployment.md](docs/project-profile/12-deployment.md).
 
 ## Coding conventions (see [04-code-conventions.md](docs/project-profile/04-code-conventions.md))
 
@@ -66,7 +66,7 @@ Full profile (architecture, conventions, data flow, APIs, business logic, deploy
 
 (The `docs/` folder also contains older, session-specific status reports from past blog-fixing work — e.g. `00_START_HERE.md`, `ACTION_PLAN.md`, `DELIVERY_SUMMARY.md`. Those are historical; `docs/project-profile/` is the current, maintained source of truth.)
 
-**Before modifying code, consult the relevant Project Profile document(s) above.** They're evidence-based (cite exact files/lines) and flag several non-obvious traps (broken build scripts, the dead contact form, the dual deploy workflows) that are easy to rediscover the hard way otherwise.
+**Before modifying code, consult the relevant Project Profile document(s) above.** They're evidence-based (cite exact files/lines) and flag several non-obvious traps (broken build scripts, the dead contact form, the deploy exclude list) that are easy to rediscover the hard way otherwise.
 
 ## Keeping this documentation current
 

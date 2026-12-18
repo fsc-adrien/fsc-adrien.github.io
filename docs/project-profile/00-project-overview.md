@@ -32,15 +32,15 @@ A marketing / lead-generation website for **FSC Software**, a Vietnam-based IT o
 
 ## Project status
 
-- **Live/active**: deployed via GitHub Pages (two workflows in [.github/workflows/](../../.github/workflows/), see [12-deployment.md](12-deployment.md)).
+- **Live/active**: deployed via GitHub Pages ([static.yml](../../.github/workflows/static.yml), see [12-deployment.md](12-deployment.md)).
 - Content is actively maintained by hand-editing static HTML (see git log: many "Update ..." commits touching individual pages, and extensive one-off session reports in [docs/](../../docs/) describing manual blog-fixing work).
-- No automated tests, no CI beyond the two deploy workflows.
+- No automated tests, no CI beyond the deploy workflow.
 - The original codebase is a customized Envato-style "corporate/business" HTML template (default page `<title>`/`<meta keywords>` on many pages still reads "business, corporate, fscsoftware, corps, template, carousel, parallax, office, team" and `scss/style.scss` credits `@Author: Adrien`), progressively rebranded and extended with FSC-specific content.
 
 ## Important limitations (Confirmed from code inspection)
 
 - **Contact form does not work in production.** The client-side AJAX call posts to `php/process.php`, but the actual handler is at the repo root (`process.php`), and GitHub Pages does not execute PHP at all. See [07-api-and-integrations.md](07-api-and-integrations.md).
 - **The blog build tooling is broken.** Both the Node/Handlebars pipeline ([scripts/build.js](../../scripts/build.js)) and the Python pipeline ([scripts/build_blogs_final.py](../../scripts/build_blogs_final.py)) resolve their input/template directories relative to `scripts/`, but the actual blog HTML and `templates/` directory live at the repo root — so neither script finds any files to process. [scripts/run_build.sh](../../scripts/run_build.sh) additionally calls a script path that no longer exists. Blog content today is maintained by directly hand-editing the static HTML files in `blog/`. See [13-known-issues-and-tech-debt.md](13-known-issues-and-tech-debt.md).
-- **Two GitHub Actions workflows both deploy to GitHub Pages on every push to `main`** ([jekyll-gh-pages.yml](../../.github/workflows/jekyll-gh-pages.yml) and [static.yml](../../.github/workflows/static.yml)) — redundant and potentially racing. See [12-deployment.md](12-deployment.md).
+- Deployed by a single GitHub Actions workflow ([static.yml](../../.github/workflows/static.yml)) that publishes only public site files — see [12-deployment.md](12-deployment.md).
 - Primary site navigation still links to generic, unbranded Envato demo pages (`news-sidebar-*.html`, `news-single-*.html`, `solutions01.html`–`solutions09.html`) alongside the real, FSC-specific content — see [13-known-issues-and-tech-debt.md](13-known-issues-and-tech-debt.md).
 - No automated test suite of any kind (`Unknown`/absent — confirmed by repo-wide search for test files).
